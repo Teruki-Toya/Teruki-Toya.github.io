@@ -234,7 +234,10 @@
   subtitle:
     ja: 自己聴取音の「自分らしさ」と価値判断を説明する聴覚情報表現の探索
     en: Auditory representations that explain "self-likeness" and value judgments of one's own voice
-  image: null
+  image: assets/img/projects/ownvoice_why.jpg
+  image_alt:
+    ja: 普段聞いている自分の声（気導音と骨導音からなる自己聴取音）と、録音して聞いた自分の声とが違って聞こえることを示す図
+    en: Illustration showing that the voice we normally hear (own voice via air and bone conduction) differs from our recorded voice
   layers:
     ja: [音響的特徴, 聴覚末梢の表現, 時間・周波数変調（STM）, 話者性（高次表現）]
     en: [Acoustic features, Peripheral auditory representation, Spectro-temporal modulation, Speaker identity (high-level)]
