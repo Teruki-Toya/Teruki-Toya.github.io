@@ -4,7 +4,7 @@
 {% block title %}Research | {{ L(site.name, lang) }}{% endblock %}
 {% block main %}
 <div class="wrap page stack-l">
-  <div class="block-head"><div><h1 class="page-title">Research</h1><p>{{ t.research_sub }}</p></div></div>
+  <div class="block-head"><div><h1 class="page-title">Research</h1><p>{{ t.research_sub|jp }}</p></div></div>
   {% for p in projects if p.featured %}{{ m.project_card(p, lang, t, lang_root, root, big=true) }}{% endfor %}
   <div class="grid-2">
     {% for p in projects if not p.featured %}{{ m.project_card(p, lang, t, lang_root, root) }}{% endfor %}

@@ -8,11 +8,11 @@
     <div class="wrap project-hero-inner">
       <div class="project-hero-text">
         <a class="back" href="{{ lang_root }}research/index.html">{{ t.back_research }}</a>
-        <div class="badges">{{ m.badge(p, t) }}{% if p.funding %}<span class="badge badge-ghost">{{ L(p.funding, lang) }}</span>{% endif %}</div>
+        <div class="badges">{{ m.badge(p, t) }}{% if p.funding %}<span class="badge badge-ghost">{{ L(p.funding, lang)|jp }}</span>{% endif %}</div>
         <span class="eyebrow">No.{{ p.num }} · {{ p.eyebrow }}</span>
-        <h1>{{ L(p.title, lang) }}</h1>
-        {% if p.subtitle %}<p class="subtitle">{{ L(p.subtitle, lang) }}</p>{% endif %}
-        <p class="lead">{{ L(p.summary, lang) }}</p>
+        <h1>{{ L(p.title, lang)|jpc }}</h1>
+        {% if p.subtitle %}<p class="subtitle">{{ L(p.subtitle, lang)|jpc }}</p>{% endif %}
+        <p class="lead">{{ L(p.summary, lang)|jp }}</p>
         <div class="tags">{% for g in L(p.tags, lang) %}<span class="tag">{{ g }}</span>{% endfor %}</div>
         {% if p.partner_url %}<a class="more" href="{{ p.partner_url }}" rel="noopener">{{ p.partner_url }} ↗</a>{% endif %}
       </div>
@@ -26,7 +26,7 @@
   <div class="wrap project-body">
     {% for s in p.sections %}
     <section class="psec">
-      <h2>{{ L(s.heading, lang) }}</h2>
+      <h2>{{ L(s.heading, lang)|jp }}</h2>
       <div class="psec-content">
         {% if s.body %}<p>{{ L(s.body, lang) }}</p>{% endif %}
         {% if s.list %}<ol class="steps">{% for x in L(s.list, lang) %}<li>{{ x }}</li>{% endfor %}</ol>{% endif %}
@@ -42,7 +42,7 @@
         {% for g in pgrants %}
         <li class="grant">
           <span class="badge {{ 'badge-solid' if g.role == 'pi' else 'badge-outline' }}">{{ t.role_pi if g.role == 'pi' else t.role_co }}</span>
-          <div><strong>{{ L(g.raw.research_project_title, lang) }}</strong>
+          <div><strong>{{ L(g.raw.research_project_title, lang)|jp }}</strong>
             <span class="muted">{{ L(g.raw.offer_organization, lang) }} {{ L(g.raw.system_name, lang) }}{% if g.raw.category %} · {{ L(g.raw.category, lang) }}{% endif %} · {{ g.from }}–{{ g.to }}</span></div>
         </li>
         {% endfor %}

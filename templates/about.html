@@ -8,8 +8,8 @@
     <div class="about-id">
       <h1 class="page-title">{{ L(site.name, lang) }}</h1>
       <p class="muted">{{ site.name.en if lang == 'ja' else site.name.ja }}</p>
-      <p>{{ L(site.position, lang) }}<br><a href="{{ site.lab_url }}" rel="noopener">{{ L(site.lab, lang) }}</a></p>
-      {% if interests %}<div class="tags">{% for x in interests %}<span class="tag">{{ L(x.keyword, lang) }}</span>{% endfor %}</div>{% endif %}
+      <p>{{ L(site.position, lang)|jp }}<br><a href="{{ site.lab_url }}" rel="noopener">{{ L(site.lab, lang)|jp }}</a></p>
+      {% if interests %}<div class="tags">{% for x in interests %}<span class="tag">{{ L(x.keyword, lang)|jp }}</span>{% endfor %}</div>{% endif %}
       <div class="link-row">{% for l in site.links %}<a href="{{ l.url }}" rel="noopener">{{ L(l.label, lang) }} ↗</a>{% endfor %}</div>
     </div>
   </div>
@@ -41,7 +41,7 @@
       <h2>Awards</h2>
       <ul class="plain">{% for i in awards %}<li><span class="muted">{{ dot_date(i.date) }}</span> {{ L(i.raw.award_name, lang) }}<br><span class="muted">{{ L(i.raw.association, lang) }}</span></li>{% endfor %}</ul>
       <h2>{{ t.contact }}</h2>
-      <p>{{ L(site.address, lang) }}<br>{{ site.email_obfuscated }}</p>
+      <p>{{ L(site.address, lang)|jp }}<br>{{ site.email_obfuscated }}</p>
     </section>
   </div>
 </div>

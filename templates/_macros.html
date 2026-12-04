@@ -4,8 +4,8 @@
   <li class="news-item" data-kind="{{ n.kind }}">
     <span class="news-date">{{ dot_date(n.date) }}</span>
     <span class="chip chip-{{ n.kind }}">{{ t['kind_' ~ n.kind] }}</span>
-    {% if n.url %}<a class="news-text" href="{{ n.url }}" rel="noopener">{{ L(n.text, lang) }}</a>
-    {% else %}<span class="news-text">{{ L(n.text, lang) }}</span>{% endif %}
+    {% if n.url %}<a class="news-text" href="{{ n.url }}" rel="noopener">{{ L(n.text, lang)|jp }}</a>
+    {% else %}<span class="news-text">{{ L(n.text, lang)|jp }}</span>{% endif %}
   </li>
 {% endfor %}
 </ul>
@@ -40,10 +40,10 @@
     {% elif p.layers %}{{ layers_art(p, lang) }}{% endif %}
   </div>
   <div class="pcard-body">
-    <div class="badges">{{ badge(p, t) }}{% if p.funding %}<span class="badge badge-ghost">{{ L(p.funding, lang) }}</span>{% endif %}</div>
+    <div class="badges">{{ badge(p, t) }}{% if p.funding %}<span class="badge badge-ghost">{{ L(p.funding, lang)|jp }}</span>{% endif %}</div>
     <span class="eyebrow">No.{{ p.num }} · {{ p.eyebrow }}</span>
-    <h3>{{ L(p.title, lang) }}</h3>
-    <p>{{ L(p.summary, lang) }}</p>
+    <h3>{{ L(p.title, lang)|jpc }}</h3>
+    <p>{{ L(p.summary, lang)|jp }}</p>
     <div class="tags">{% for g in L(p.tags, lang) %}<span class="tag">{{ g }}</span>{% endfor %}</div>
   </div>
 </a>

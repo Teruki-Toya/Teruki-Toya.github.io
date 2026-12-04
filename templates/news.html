@@ -5,7 +5,7 @@
 {% block main %}
 <div class="wrap page">
   <div class="block-head">
-    <div><h1 class="page-title">News</h1><p>{{ t.news_sub }}</p></div>
+    <div><h1 class="page-title">News</h1><p>{{ t.news_sub|jp }}</p></div>
     {{ m.news_filters(t) }}
   </div>
   {{ m.news_list(news, lang, t) }}

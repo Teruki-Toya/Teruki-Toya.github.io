@@ -24,6 +24,12 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
+try:  # 日本語の文節区切り（改行位置の調整）に使う
+    import budoux
+    _BUDOUX = budoux.load_default_japanese_parser()
+except ImportError:  # 無くてもビルドは通る（改行調整なし）
+    _BUDOUX = None
+
 ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT / "data" / "researchmap"
 CONTENT = ROOT / "content"
@@ -103,6 +109,42 @@ def L(d, lang, fallback=True):
     if (v is None or v == "" or v == []) and fallback:
         v = d.get("ja") if lang == "en" else d.get("en")
     return v if v is not None else ""
+
+
+def jp(text):
+    """日本語を文節単位でしか改行しないようにする Jinja フィルタ。
+
+    BudouX で文節に区切り、区切り位置に <wbr> を入れて word-break: keep-all の span で包む。
+    文節の途中（例「助|教」「音響技|術」）では改行されず、空白・句読点・文節の切れ目でのみ改行される。
+    文言を変えても自動で適用されるので、テンプレート側で | jp を付けておけばよい。
+    """
+    if text is None:
+        return ""
+    s = str(text)
+    if not CJK.search(s) or _BUDOUX is None:
+        return s
+    chunks = _BUDOUX.parse(s)
+    return Markup('<span class="kp">' + "<wbr>".join(html.escape(c, quote=False) for c in chunks) + "</span>")
+
+
+def jpc(text):
+    """見出し・リード文用。jp に加えて読点「、」の後を優先的な改行位置にする。
+
+    読点で区切った節をそれぞれ inline-block にするので、1行に収まらないときは節の頭から次の行に送られる
+    （例「〜解き明かし、日常の / 音コミュニケーション〜」ではなく「〜解き明かし、 / 日常の音〜」）。
+    節が1行より長い場合は、その節の中で文節単位に折り返す。長い段落には使わない。
+    """
+    if text is None:
+        return ""
+    s = str(text)
+    if not CJK.search(s) or _BUDOUX is None:
+        return s
+    clauses = [c for c in re.split(r"(?<=[、，,。！？])", s) if c]
+    out = []
+    for c in clauses:
+        inner = "<wbr>".join(html.escape(x, quote=False) for x in _BUDOUX.parse(c))
+        out.append(f'<span class="kc">{inner}</span>')
+    return Markup('<span class="kp">' + "<wbr>".join(out) + "</span>")
 
 
 def esc(s):
@@ -434,6 +476,8 @@ def main():
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]),
                       trim_blocks=True, lstrip_blocks=True)
+    env.filters["jp"] = jp
+    env.filters["jpc"] = jpc
     env.globals.update(L=L, CATEGORIES=CATEGORIES, dot_date=dot_date, fmt_date=fmt_date)
     today = dt.date.today()
 

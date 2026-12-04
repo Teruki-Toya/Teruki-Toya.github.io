@@ -33,17 +33,22 @@ email_obfuscated: t.toya [at] yamanashi.ac.jp
 
 hero:
   eyebrow: HEARING · SPEECH · BONE CONDUCTION · ACOUSTIC SIGNAL PROCESSING
-  title: "Listening to the body,<br>engineering the sound."
+  # 英語の大見出し。<br> の位置で改行します
+  title: "Asking how we hear and speak,<br>answering with sound."
+  # 候補（差し替え用）:
+  #   "Listening to the body,<br>engineering the sound."
+  #   "From the science of hearing and speech<br>to new value in sound."
+  #   "Curious about how we hear and speak —<br>and what sound can do for people."
   lead:
-    ja: 聴こえと声のしくみを解き明かし、診断・聴取支援・音声インタフェースのための音響技術をつくる。
-    en: Uncovering how we hear and perceive voices, and building acoustic technologies for diagnosis, hearing support and speech interfaces.
+    ja: ヒトの聴覚や発話のしくみを解き明かし、日常の音コミュニケーションや医療・ヘルスケア等に新たな価値を生み出す。
+    en: Uncovering how humans hear and speak, to create new value in everyday sound communication, medicine and healthcare.
 
 profile_image: assets/img/profile.jpg
 
 links:
   - {label: researchmap, url: "https://researchmap.jp/t-toya"}
   - {label: KAKEN, url: "https://kaken.nii.ac.jp/ja/search/?qm=00911223"}
-  - {label: X, url: "https://x.com/"}   # ← 正しいアカウントURLに変更してください
+  - {label: X, url: "https://x.com/teruki_toya"}
   - {label: {ja: メディア感性工学研究室, en: Media Kansei Eng. Lab.}, url: "https://www.ccn.yamanashi.ac.jp/~ozawa/"}
 
 # トップページに表示するニュース件数
