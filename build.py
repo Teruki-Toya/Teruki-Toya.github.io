@@ -314,6 +314,8 @@ def cite(item, lang, ctx):
     it, c = item["raw"], item["cat"]
     title = L(it.get("paper_title") or it.get("presentation_title") or it.get("book_title")
               or it.get("industrial_property_right_title") or it.get("award_name"), lang)
+    if it.get("invited"):  # タイトル先頭の「（招待講演）」は [招待] 表示と重複するので外す
+        title = re.sub(r"^\s*[（(]\s*(招待講演|招待|invited( talk)?)\s*[）)]\s*", "", title or "", flags=re.I)
     jp = bool(CJK.search(title or ""))
     q1, q2, sep = ("“", "”", "，") if jp else ("“", "”", ", ")
     date = fmt_date(item["date"], "ja" if jp else "en")
