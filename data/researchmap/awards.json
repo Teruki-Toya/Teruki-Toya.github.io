@@ -1,6 +1,69 @@
 {
- "total_items": 6,
+ "total_items": 7,
  "items": [
+  {
+   "@id": "https://api.researchmap.jp/t-toya/awards/55619955",
+   "@type": "awards",
+   "@reverse": "https://api.researchmap.jp/t-toya/awards",
+   "rm:id": "55619955",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": true,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T13:11:05Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T13:11:21Z",
+   "award_name": {
+    "ja": "Silver Prize - IEEE GCCE 2026 Excellent Paper Awards",
+    "en": "Silver Prize - IEEE GCCE 2026 Excellent Paper Awards"
+   },
+   "winners": {
+    "ja": [
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Ayumu Miki"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ],
+    "en": [
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Ayumu Miki"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ]
+   },
+   "award_title": {
+    "ja": "Comparison of perceptual suppression of air-conducted pure tones using bone- and cartilage-conducted secondary sounds",
+    "en": "Comparison of perceptual suppression of air-conducted pure tones using bone- and cartilage-conducted secondary sounds"
+   },
+   "association": {
+    "ja": "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE2026)",
+    "en": "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE2026)"
+   },
+   "award_date": "2026-10",
+   "identifiers": {
+    "rm:research_project_id": [
+     "48253677"
+    ]
+   },
+   "see_also": [
+    {
+     "@id": "https://api.researchmap.jp/t-toya/research_projects/48253677",
+     "label": "rm:research_project_id"
+    }
+   ]
+  },
   {
    "@id": "https://api.researchmap.jp/t-toya/awards/48412035",
    "@type": "awards",

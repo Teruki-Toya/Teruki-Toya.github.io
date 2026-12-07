@@ -550,7 +550,8 @@ def main():
         for p in projects:
             rel = [i for i in items if p["slug"] in i["projects"]]
             pg = [g for g in grants if g["id"] in set(map(str, p.get("grants") or []))]
-            render("project.html", prefix + f"research/{p['slug']}.html", p=p, rel=rel, pgrants=pg)
+            render("project.html", prefix + f"research/{p['slug']}.html", p=p, rel=rel, pgrants=pg,
+                   items_by_id={i["id"]: i for i in items})
         render("publications.html", prefix + "publications.html", items=items, fys=fys, counts=counts)
         render("grants.html", prefix + "grants.html", grants=grants)
         render("about.html", prefix + "about.html", profile=profile,

@@ -8,7 +8,7 @@
  "rm:created": "2023-04-13T02:26:39Z",
  "rm:modifier_id": "R000050523",
  "rm:modifier_type": "myself",
- "rm:modified": "2026-08-28T07:00:01Z",
+ "rm:modified": "2026-12-07T13:11:21Z",
  "permalink": "t-toya",
  "family_name": {
   "ja": "鳥谷",
@@ -525,25 +525,25 @@
    "@id": "https://api.researchmap.jp/t-toya/awards",
    "@type": "awards",
    "@reverse": "https://api.researchmap.jp/t-toya",
-   "total_items": 6,
+   "total_items": 7,
    "items": [
     {
-     "@id": "https://api.researchmap.jp/t-toya/awards/48412035",
+     "@id": "https://api.researchmap.jp/t-toya/awards/55619955",
      "@type": "awards",
      "@reverse": "https://api.researchmap.jp/t-toya/awards",
-     "rm:id": "48412035",
+     "rm:id": "55619955",
      "rm:user_id": "R000050523",
      "display": "disclosed",
-     "major_achievement": false,
+     "major_achievement": true,
      "rm:creator_id": "R000050523",
      "rm:creator_type": "myself",
-     "rm:created": "2024-11-11T00:18:17Z",
+     "rm:created": "2026-12-07T13:11:05Z",
      "rm:modifier_id": "R000050523",
      "rm:modifier_type": "myself",
-     "rm:modified": "2024-11-11T00:19:16Z",
+     "rm:modified": "2026-12-07T13:11:21Z",
      "award_name": {
-      "ja": "Silver Prize - IEEE GCCE 2024 Excellent Paper Awards",
-      "en": "Silver Prize - IEEE GCCE 2024 Excellent Paper Awards"
+      "ja": "Silver Prize - IEEE GCCE 2026 Excellent Paper Awards",
+      "en": "Silver Prize - IEEE GCCE 2026 Excellent Paper Awards"
      },
      "winners": {
       "ja": [
@@ -551,7 +551,7 @@
         "name": "Teruki Toya"
        },
        {
-        "name": "Taichi Kouno"
+        "name": "Ayumu Miki"
        },
        {
         "name": "Kenji Ozawa"
@@ -562,7 +562,7 @@
         "name": "Teruki Toya"
        },
        {
-        "name": "Taichi Kouno"
+        "name": "Ayumu Miki"
        },
        {
         "name": "Kenji Ozawa"
@@ -570,65 +570,238 @@
       ]
      },
      "award_title": {
-      "ja": "Towards Mimicking Speakers' Own Perceived Voice by Subjective Evaluation Considering Bone-Conduction Transmission Characteristics",
-      "en": "Towards Mimicking Speakers' Own Perceived Voice by Subjective Evaluation Considering Bone-Conduction Transmission Characteristics"
+      "ja": "Comparison of perceptual suppression of air-conducted pure tones using bone- and cartilage-conducted secondary sounds",
+      "en": "Comparison of perceptual suppression of air-conducted pure tones using bone- and cartilage-conducted secondary sounds"
      },
      "association": {
-      "ja": "2024 IEEE 13th Global Conference on Consumer Electronics (GCCE2024)",
-      "en": "2024 IEEE 13th Global Conference on Consumer Electronics (GCCE2024)"
+      "ja": "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE2026)",
+      "en": "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE2026)"
      },
-     "award_date": "2024-10",
+     "award_date": "2026-10",
      "identifiers": {
       "rm:research_project_id": [
-       "48253706"
+       "48253677"
       ]
      },
      "see_also": [
       {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253706",
+       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253677",
+       "label": "rm:research_project_id"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/published_papers",
+   "@type": "published_papers",
+   "@reverse": "https://api.researchmap.jp/t-toya",
+   "total_items": 38,
+   "items": [
+    {
+     "@id": "https://api.researchmap.jp/t-toya/published_papers/55619840",
+     "@type": "published_papers",
+     "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+     "rm:id": "55619840",
+     "rm:user_id": "R000050523",
+     "display": "disclosed",
+     "major_achievement": true,
+     "rm:creator_id": "R000050523",
+     "rm:creator_type": "myself",
+     "rm:created": "2026-12-07T12:47:56Z",
+     "rm:modifier_id": "R000050523",
+     "rm:modifier_type": "myself",
+     "rm:modified": "2026-12-07T12:48:01Z",
+     "paper_title": {
+      "ja": "Preliminary study on estimating bone- and cartilage-conduction auditory transfer characteristics based on perceptual cancellation",
+      "en": "Preliminary study on estimating bone- and cartilage-conduction auditory transfer characteristics based on perceptual cancellation"
+     },
+     "authors": {
+      "ja": [
+       {
+        "name": "Teruki Toya"
+       },
+       {
+        "name": "Ayumu Miki"
+       },
+       {
+        "name": "Kenji Ozawa"
+       }
+      ],
+      "en": [
+       {
+        "name": "Teruki Toya"
+       },
+       {
+        "name": "Ayumu Miki"
+       },
+       {
+        "name": "Kenji Ozawa"
+       }
+      ]
+     },
+     "published_paper_owner_roles": [
+      "lead",
+      "corresponding"
+     ],
+     "publication_date": "2026-11-09",
+     "publication_name": {
+      "ja": "Proceedings of Annual Summit and Conference of Asia-Pacific Signal and Information Processing Association 2026 (APSIPA ASC 2026)",
+      "en": "Proceedings of Annual Summit and Conference of Asia-Pacific Signal and Information Processing Association 2026 (APSIPA ASC 2026)"
+     },
+     "starting_page": "1",
+     "ending_page": "6",
+     "languages": [
+      "eng"
+     ],
+     "referee": true,
+     "invited": false,
+     "published_paper_type": "international_conference_proceedings",
+     "rm:is_open_access": false,
+     "identifiers": {
+      "rm:research_project_id": [
+       "48253677"
+      ]
+     },
+     "see_also": [
+      {
+       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253677",
        "label": "rm:research_project_id"
       }
      ]
     },
     {
-     "@id": "https://api.researchmap.jp/t-toya/awards/45584170",
-     "@type": "awards",
-     "@reverse": "https://api.researchmap.jp/t-toya/awards",
-     "rm:id": "45584170",
+     "@id": "https://api.researchmap.jp/t-toya/published_papers/55619831",
+     "@type": "published_papers",
+     "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+     "rm:id": "55619831",
      "rm:user_id": "R000050523",
      "display": "disclosed",
-     "major_achievement": false,
+     "major_achievement": true,
      "rm:creator_id": "R000050523",
      "rm:creator_type": "myself",
-     "rm:created": "2024-02-13T04:54:49Z",
+     "rm:created": "2026-12-07T12:45:37Z",
      "rm:modifier_id": "R000050523",
      "rm:modifier_type": "myself",
-     "rm:modified": "2024-02-13T04:54:49Z",
-     "award_name": {
-      "ja": "粟屋 潔学術奨励賞",
-      "en": "Awaya Prize Young Researcher Award"
+     "rm:modified": "2026-12-07T12:46:01Z",
+     "paper_title": {
+      "ja": "Comparison of perceptual suppression of air-conducted pure tones using bone- and cartilage-conducted secondary sounds",
+      "en": "Comparison of perceptual suppression of air-conducted pure tones using bone- and cartilage-conducted secondary sounds"
      },
-     "winners": {
+     "authors": {
       "ja": [
        {
-        "name": "鳥谷輝樹"
+        "name": "Teruki Toya"
+       },
+       {
+        "name": "Ayumu Miki"
+       },
+       {
+        "name": "Kenji Ozawa"
        }
       ],
       "en": [
        {
         "name": "Teruki Toya"
+       },
+       {
+        "name": "Ayumu Miki"
+       },
+       {
+        "name": "Kenji Ozawa"
        }
       ]
      },
-     "award_title": {
-      "ja": "インパルス応答測定原理を応用した中耳インピーダンスメーターの改良",
-      "en": "Improvement of middle ear impedance meter based on principles of impulse response measurement"
+     "published_paper_owner_roles": [
+      "lead",
+      "corresponding"
+     ],
+     "publication_date": "2026-10-26",
+     "publication_name": {
+      "ja": "Proceedings of the 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE 2026)",
+      "en": "Proceedings of the 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE 2026)"
      },
-     "association": {
-      "ja": "日本音響学会",
-      "en": "Acoustical Society of Japan"
+     "starting_page": "1079",
+     "ending_page": "1080",
+     "languages": [
+      "eng"
+     ],
+     "referee": true,
+     "invited": false,
+     "published_paper_type": "international_conference_proceedings",
+     "rm:is_open_access": false,
+     "identifiers": {
+      "rm:research_project_id": [
+       "48253677"
+      ]
      },
-     "award_date": "2024-01",
+     "see_also": [
+      {
+       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253677",
+       "label": "rm:research_project_id"
+      }
+     ]
+    },
+    {
+     "@id": "https://api.researchmap.jp/t-toya/published_papers/55619794",
+     "@type": "published_papers",
+     "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+     "rm:id": "55619794",
+     "rm:user_id": "R000050523",
+     "display": "disclosed",
+     "major_achievement": true,
+     "rm:creator_id": "R000050523",
+     "rm:creator_type": "myself",
+     "rm:created": "2026-12-07T12:43:22Z",
+     "rm:modifier_id": "R000050523",
+     "rm:modifier_type": "myself",
+     "rm:modified": "2026-12-07T12:43:27Z",
+     "paper_title": {
+      "ja": "Wideband Frequency Impedance Measurement of the Middle Ear Under Sweeping Static Pressure",
+      "en": "Wideband Frequency Impedance Measurement of the Middle Ear Under Sweeping Static Pressure"
+     },
+     "authors": {
+      "ja": [
+       {
+        "name": "Keigo Shimizu"
+       },
+       {
+        "name": "Kenji Ozawa"
+       },
+       {
+        "name": "Teruki Toya"
+       }
+      ],
+      "en": [
+       {
+        "name": "Keigo Shimizu"
+       },
+       {
+        "name": "Kenji Ozawa"
+       },
+       {
+        "name": "Teruki Toya"
+       }
+      ]
+     },
+     "published_paper_owner_roles": [
+      "last",
+      "corresponding"
+     ],
+     "publication_date": "2026-10-26",
+     "publication_name": {
+      "ja": "Proceedings of the 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE 2026)",
+      "en": "Proceedings of the 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE 2026)"
+     },
+     "starting_page": "222",
+     "ending_page": "223",
+     "languages": [
+      "eng"
+     ],
+     "referee": true,
+     "invited": false,
+     "published_paper_type": "international_conference_proceedings",
+     "rm:is_open_access": false,
      "identifiers": {
       "rm:research_project_id": [
        "44397623"
@@ -642,162 +815,62 @@
      ]
     },
     {
-     "@id": "https://api.researchmap.jp/t-toya/awards/42579936",
-     "@type": "awards",
-     "@reverse": "https://api.researchmap.jp/t-toya/awards",
-     "rm:id": "42579936",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2023-06-21T13:17:57Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2023-06-21T13:17:57Z",
-     "award_name": {
-      "ja": "学生研究奨励賞",
-      "en": "Student-Research Encouraging Prize"
-     },
-     "award_title": {
-      "ja": "気導・骨導の遅延聴覚フィードバックが発話に与える影響"
-     },
-     "association": {
-      "ja": "日本音響学会電気音響研究会",
-      "en": "Workshop for Electroacoustics, Acoustical Society of Japan"
-     },
-     "award_date": "2016-10"
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/awards/42579954",
-     "@type": "awards",
-     "@reverse": "https://api.researchmap.jp/t-toya/awards",
-     "rm:id": "42579954",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2023-06-21T13:22:17Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2023-06-21T13:22:17Z",
-     "award_name": {
-      "en": "NCSP'16 Student Paper Award"
-     },
-     "award_title": {
-      "en": "Study on effects of speech production during delayed auditory feedback for air-conducted and bone-conducted speech"
-     },
-     "association": {
-      "en": "Research Institute of Signal Processing"
-     },
-     "award_date": "2016-03"
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/awards/42579942",
-     "@type": "awards",
-     "@reverse": "https://api.researchmap.jp/t-toya/awards",
-     "rm:id": "42579942",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2023-06-21T13:20:40Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2023-06-21T13:20:40Z",
-     "award_name": {
-      "ja": "優秀学生賞",
-      "en": "Best Student Award"
-     },
-     "association": {
-      "ja": "電子情報通信学会北陸支部",
-      "en": "Hokuriku Branch, The Institute of Electronics, Information and Communication Engineers"
-     },
-     "award_date": "2016-03"
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/awards/42579987",
-     "@type": "awards",
-     "@reverse": "https://api.researchmap.jp/t-toya/awards",
-     "rm:id": "42579987",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2023-06-21T13:29:47Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2023-06-21T13:29:47Z",
-     "award_name": {
-      "ja": "優秀論文発表賞",
-      "en": "Best Paper & Presentation Award"
-     },
-     "award_title": {
-      "ja": "心理物理的同調曲線による抑圧性マスキングの検討",
-      "en": "Experimental study on suppressive masking based on psychophysical tuning curve"
-     },
-     "association": {
-      "ja": "日本音響学会北陸支部",
-      "en": "Hokuriku Branch, Acoustical Society of Japan"
-     },
-     "award_date": "2015-11"
-    }
-   ]
-  },
-  {
-   "@id": "https://api.researchmap.jp/t-toya/published_papers",
-   "@type": "published_papers",
-   "@reverse": "https://api.researchmap.jp/t-toya",
-   "total_items": 30,
-   "items": [
-    {
-     "@id": "https://api.researchmap.jp/t-toya/published_papers/54765849",
+     "@id": "https://api.researchmap.jp/t-toya/published_papers/55619785",
      "@type": "published_papers",
      "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
-     "rm:id": "54765849",
+     "rm:id": "55619785",
      "rm:user_id": "R000050523",
      "display": "disclosed",
      "major_achievement": true,
      "rm:creator_id": "R000050523",
      "rm:creator_type": "myself",
-     "rm:created": "2026-08-28T05:41:31Z",
+     "rm:created": "2026-12-07T12:40:10Z",
      "rm:modifier_id": "R000050523",
      "rm:modifier_type": "myself",
-     "rm:modified": "2026-08-28T06:57:39Z",
+     "rm:modified": "2026-12-07T12:40:15Z",
      "paper_title": {
-      "en": "MBCTN: A Multi-band Convolutional Tensor Network for Speech Imagery EEG Decoding"
+      "ja": "Restoring Bone-Conducted Whispered Speech Using Self-supervised Voice Conversion with Pseudo Bone-Conduction Data Augmentation",
+      "en": "Restoring Bone-Conducted Whispered Speech Using Self-supervised Voice Conversion with Pseudo Bone-Conduction Data Augmentation"
      },
      "authors": {
-      "en": [
+      "ja": [
        {
-        "name": "Jianghan Yan"
-       },
-       {
-        "name": "Xuanyu Jin"
-       },
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Wanzeng Kong"
+        "name": "Akihiko Kusada"
        },
        {
         "name": "Kenji Ozawa"
+       },
+       {
+        "name": "Teruki Toya"
+       }
+      ],
+      "en": [
+       {
+        "name": "Akihiko Kusada"
+       },
+       {
+        "name": "Kenji Ozawa"
+       },
+       {
+        "name": "Teruki Toya"
        }
       ]
      },
+     "published_paper_owner_roles": [
+      "last",
+      "corresponding"
+     ],
      "publisher": {
-      "en": "Springer Nature Singapore"
+      "en": "Springer Nature Switzerland"
      },
-     "publication_date": "2026-06-01",
+     "publication_date": "2026-09-19",
      "publication_name": {
-      "en": "Communications in Computer and Information Science"
+      "ja": "Speech and Computer (SPECOM 2026), Lecture Notes in Artificial Intelligence, A. Karpov and B. Gerazov, Eds. Springer",
+      "en": "Speech and Computer (SPECOM 2026), Lecture Notes in Artificial Intelligence, A. Karpov and B. Gerazov, Eds. Springer"
      },
-     "starting_page": "204",
-     "ending_page": "219",
+     "volume": "16935",
+     "starting_page": "409",
+     "ending_page": "424",
      "languages": [
       "eng"
      ],
@@ -807,27 +880,27 @@
      "rm:is_open_access": false,
      "identifiers": {
       "doi": [
-       "10.1007/978-981-95-8978-4_16"
+       "10.1007/978-3-032-37870-5_29"
       ],
       "issn": [
-       "1865-0929"
+       "0302-9743"
       ],
       "e_issn": [
-       "1865-0937"
+       "1611-3349"
       ],
       "isbn": [
-       "9789819589777",
-       "9789819589784"
+       "9783032378699",
+       "9783032378705"
       ]
      },
      "see_also": [
       {
        "label": "doi",
-       "@id": "https://doi.org/10.1007/978-981-95-8978-4_16",
+       "@id": "https://doi.org/10.1007/978-3-032-37870-5_29",
        "is_downloadable": false
       },
       {
-       "@id": "https://link.springer.com/content/pdf/10.1007/978-981-95-8978-4_16",
+       "@id": "https://link.springer.com/content/pdf/10.1007/978-3-032-37870-5_29",
        "label": "url",
        "is_downloadable": false
       }
@@ -3248,861 +3321,55 @@
    "@id": "https://api.researchmap.jp/t-toya/presentations",
    "@type": "presentations",
    "@reverse": "https://api.researchmap.jp/t-toya",
-   "total_items": 54,
+   "total_items": 60,
    "items": [
     {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/53164244",
+     "@id": "https://api.researchmap.jp/t-toya/presentations/55619885",
      "@type": "presentations",
      "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "53164244",
+     "rm:id": "55619885",
      "rm:user_id": "R000050523",
      "display": "disclosed",
-     "major_achievement": false,
+     "major_achievement": true,
      "rm:creator_id": "R000050523",
      "rm:creator_type": "myself",
-     "rm:created": "2026-04-01T06:25:05Z",
+     "rm:created": "2026-12-07T12:57:44Z",
      "rm:modifier_id": "R000050523",
      "rm:modifier_type": "myself",
-     "rm:modified": "2026-04-01T06:25:05Z",
+     "rm:modified": "2026-12-07T12:57:47Z",
      "presentation_title": {
-      "ja": "音声の音高と音色の知覚の個人性調査"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "森田 翔太"
-       },
-       {
-        "name": "鳥谷 輝樹"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第155回（2026年春季）研究発表会"
-     },
-     "publication_date": "2026-03-17",
-     "from_event_date": "2026-03-17",
-     "to_event_date": "2026-03-19",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "poster_presentation",
-     "rm:is_open_access": false
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/53164222",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "53164222",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2026-04-01T06:24:18Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2026-04-01T06:25:27Z",
-     "presentation_title": {
-      "ja": "時空間音圧分布画像を用いた音源分離にマイクロホンアレイの位置ずれが及ぼす影響"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "富田 浩音"
-       },
-       {
-        "name": "坂本 修一"
-       },
-       {
-        "name": "鳥谷 輝樹"
-       },
-       {
-        "name": "小澤 賢司"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第155回（2026年春季）研究発表会"
-     },
-     "publication_date": "2026-03-17",
-     "from_event_date": "2026-03-17",
-     "to_event_date": "2026-03-19",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "poster_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "47329565"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/53164195",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "53164195",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2026-04-01T06:23:21Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2026-04-01T06:25:35Z",
-     "presentation_title": {
-      "ja": "位相を含む時空間スペクトル画像に対する欠損修復に基づく雑音抑圧の改良"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "両角 有真"
-       },
-       {
-        "name": "鳥谷 輝樹"
-       },
-       {
-        "name": "小澤 賢司"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第155回（2026年春季）研究発表会"
-     },
-     "publication_date": "2026-03-17",
-     "from_event_date": "2026-03-17",
-     "to_event_date": "2026-03-19",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "poster_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "47329565"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/53163004",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "53163004",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2026-04-01T05:43:15Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2026-04-01T05:43:15Z",
-     "presentation_title": {
-      "ja": "大学工学部教員3年目の研究すゝめ方事例"
+      "ja": "（招待講演）伝音難聴非侵襲診断に向けた耳内音響計測法開発の歩みと展望"
      },
      "presenters": {
       "ja": [
        {
         "name": "鳥谷輝樹"
-       }
-      ]
-     },
-     "event": {
-      "ja": "ビギナーズセミナー（学生・若手フォーラム主催） @日本音響学会第155回（2026年春季）研究発表会"
-     },
-     "publication_date": "2026-03-17",
-     "from_event_date": "2026-03-17",
-     "to_event_date": "2026-03-17",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "public_discourse",
-     "rm:is_open_access": false
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/53162814",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "53162814",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2026-04-01T05:39:37Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2026-04-01T05:39:37Z",
-     "presentation_title": {
-      "ja": "骨導・軟骨導音提示による気導音抑圧に最適な位相条件の検討",
-      "en": "Preliminary study on the optimal phase condition of bone-conduction stimulation for suppression of air-conducted sound"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "鳥谷 輝樹"
-       },
-       {
-        "name": "三木 歩"
-       },
-       {
-        "name": "小澤 賢司"
-       }
-      ],
-      "en": [
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Ayumu Miki"
-       },
-       {
-        "name": "Kenji Ozawa"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第155回（2026年春季）研究発表会"
-     },
-     "publication_date": "2026-03-17",
-     "from_event_date": "2026-03-17",
-     "to_event_date": "2026-03-17",
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "oral_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "48253677"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253677",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/51216999",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "51216999",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-09-20T01:54:57Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-09-20T01:54:57Z",
-     "presentation_title": {
-      "ja": "両耳提示された気導音の抑圧に向けた骨導提示方式の検討",
-      "en": "Consideration on a setup/procedure of bone-conduction stimulation for suppression of binaural air-conducted sound"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "鳥谷輝樹"
-       },
-       {
-        "name": "三木歩"
-       },
-       {
-        "name": "幸田怜奈"
-       },
-       {
-        "name": "小澤賢司"
-       }
-      ],
-      "en": [
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Ayumu Miki"
-       },
-       {
-        "name": "Reina Koda"
-       },
-       {
-        "name": "Kenji Ozawa"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第154回（2025年秋季）研究発表会",
-      "en": "154th (2025 Autumn) Meeting of Acoust. Soc. Jpn."
-     },
-     "publication_date": "2025-09-12",
-     "from_event_date": "2025-09-10",
-     "to_event_date": "2025-09-12",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "oral_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "48253677"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253677",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/51216983",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "51216983",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-09-20T01:51:47Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-09-20T01:51:47Z",
-     "presentation_title": {
-      "ja": "音楽信号を用いた電子打診の実用化に向けた検討",
-      "en": "Towards the practical application of electronic percussion using musical signals"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "松井希和"
-       },
-       {
-        "name": "清水唯衣"
-       },
-       {
-        "name": "鳥谷輝樹"
-       },
-       {
-        "name": "小澤賢司"
-       }
-      ],
-      "en": [
-       {
-        "name": "Kiwa Matsui"
-       },
-       {
-        "name": "Yui Shimizu"
-       },
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Kenji Ozawa"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第154回（2025年秋季）研究発表会",
-      "en": "154th (2025 Autumn) Meeting of Acoust. Soc. Jpn."
-     },
-     "publication_date": "2025-09-11",
-     "from_event_date": "2025-09-10",
-     "to_event_date": "2025-09-12",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "poster_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "48253682"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253682",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/51216972",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "51216972",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-09-20T01:50:01Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-09-20T01:50:01Z",
-     "presentation_title": {
-      "ja": "小規模マイクロホンアレイから得た時空間スペクトルに基づくスパースベイズ音源分離",
-      "en": "Sparse Bayesian sound source separation based on spatiotemporal spectrum obtained from a small microphone array"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "有泉千太"
-       },
-       {
-        "name": "鳥谷 輝樹"
-       },
-       {
-        "name": "小澤賢司"
-       }
-      ],
-      "en": [
-       {
-        "name": "Senta Ariizumi"
-       },
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Kenji Ozawa"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第154回（2025年秋季）研究発表会",
-      "en": "154th (2025 Autumn) Meeting of Acoust. Soc. Jpn."
-     },
-     "publication_date": "2025-09-10",
-     "from_event_date": "2025-09-10",
-     "to_event_date": "2025-09-12",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "poster_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "47329565"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/51203518",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "51203518",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-09-18T13:34:32Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-09-18T13:34:32Z",
-     "presentation_title": {
-      "ja": "小型マイクロホンアレイを用いた雑音抑圧システムの実機リアルタイム化",
-      "en": "Real-time ISSS noise suppression system using a small microphone array"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "鳥谷輝樹"
-       },
-       {
-        "name": "原口侑梧"
-       },
-       {
-        "name": "花形駿太"
-       },
-       {
-        "name": "粟盛智也"
-       },
-       {
-        "name": "小澤賢司"
-       }
-      ],
-      "en": [
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Yugo Haraguchi"
-       },
-       {
-        "name": "Shunta Hanagata"
-       },
-       {
-        "name": "Tomoya Awamori"
-       },
-       {
-        "name": "Kenji Ozawa"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第154回（2025年秋季）研究発表会",
-      "en": "154th (2025 Autumn) Meeting of Acoust. Soc. Jpn."
-     },
-     "publication_date": "2025-09-10",
-     "from_event_date": "2025-09-10",
-     "to_event_date": "2025-09-12",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "poster_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "47329565"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/51203507",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "51203507",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-09-18T13:32:54Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-09-18T13:32:54Z",
-     "presentation_title": {
-      "ja": "位相を含む時空間スペクトル画像に対する画像修復に基づく雑音抑圧の検討",
-      "en": "Noise suppression based on image restoration of spatiotemporal spectral images including phase information"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "両角有真"
-       },
-       {
-        "name": "鳥谷輝樹"
-       },
-       {
-        "name": "小澤賢司"
-       }
-      ],
-      "en": [
-       {
-        "name": "Yuma Morozumi"
-       },
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Kenji Ozawa"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第154回（2025年秋季）研究発表会",
-      "en": "154th (2025 Autumn) Meeting of Acoust. Soc. Jpn."
-     },
-     "publication_date": "2025-09-10",
-     "from_event_date": "2025-09-10",
-     "to_event_date": "2025-09-12",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "poster_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "47329565"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/51203500",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "51203500",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-09-18T13:31:16Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-09-18T13:31:16Z",
-     "presentation_title": {
-      "ja": "骨導無発声音声の明瞭度向上に向けた音声強調システムの検討",
-      "en": "Investigation of speech enhancement systems for improving intelligibility of bone-conducted whispered speech"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "草田晃彦"
-       },
-       {
-        "name": "小澤賢司"
-       },
-       {
-        "name": "鳥谷輝樹"
-       }
-      ],
-      "en": [
-       {
-        "name": "Akihiko Kusada"
-       },
-       {
-        "name": "Kenji Ozawa"
-       },
-       {
-        "name": "Teruki Toya"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第154回（2025年秋季）研究発表会",
-      "en": "154th (2025 Autumn) Meeting of Acoust. Soc. Jpn."
-     },
-     "publication_date": "2025-09-10",
-     "from_event_date": "2025-09-10",
-     "to_event_date": "2025-09-12",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "poster_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "48253677"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253677",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/51056269",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "51056269",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-09-04T13:02:19Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-09-04T13:02:19Z",
-     "presentation_title": {
-      "ja": "音楽信号による打診における測定方法の検討",
-      "en": "Fundamental Study on Measurement Methods for Percussion Inspection Using Musical Signals"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "清水唯衣"
-       },
-       {
-        "name": "鳥谷輝樹"
-       },
-       {
-        "name": "小澤賢司"
-       }
-      ],
-      "en": [
-       {
-        "name": "Yui Shimizu"
-       },
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Kenji Ozawa"
-       }
-      ]
-     },
-     "event": {
-      "ja": "第24 回情報科学技術フォーラム（FIT2015）",
-      "en": "24th IPSJ Forum on Information Technology"
-     },
-     "publication_date": "2025-09-04",
-     "from_event_date": "2025-09-03",
-     "to_event_date": "2025-09-05",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "oral_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "48253682"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253682",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/51056257",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "51056257",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-09-04T12:59:44Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-09-04T13:02:46Z",
-     "presentation_title": {
-      "ja": "マイクロホンの周波数特性の校正がISSS 法による雑音抑制に及ぼす効果",
-      "en": "Effect of Microphone Frequency Response Calibration on Noise Suppression by the ISSS Method"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "原口侑梧"
-       },
-       {
-        "name": "鳥谷輝樹"
-       },
-       {
-        "name": "小澤賢司"
-       }
-      ],
-      "en": [
-       {
-        "name": "Yugo Haraguchi"
-       },
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Kenji Ozawa"
-       }
-      ]
-     },
-     "event": {
-      "ja": "第24 回情報科学技術フォーラム（FIT2015）",
-      "en": "24th IPSJ Forum on Information Technology"
-     },
-     "publication_date": "2025-09-04",
-     "from_event_date": "2025-09-03",
-     "to_event_date": "2025-09-05",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "oral_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "47329565"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/49601812",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "49601812",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-03-30T10:04:45Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-03-30T10:04:45Z",
-     "presentation_title": {
-      "ja": "外耳道内圧掃引下でのインパルス応答測定による伝音難聴検査法の検討"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "鳥谷輝樹"
-       },
-       {
-        "name": "周迪"
        },
        {
         "name": "村越道生"
+       },
+       {
+        "name": "杉本寿史"
+       },
+       {
+        "name": "中島龍一"
+       },
+       {
+        "name": "武居渡"
        }
       ]
      },
      "event": {
-      "ja": "日本音響学会第153回（2025年春季）研究発表会"
+      "ja": "日本音響学会第156回（2026年秋季）研究発表会"
      },
-     "publication_date": "2025-03-18",
-     "from_event_date": "2025-03-17",
-     "to_event_date": "2025-03-19",
-     "invited": false,
+     "publication_date": "2026-09-09",
+     "from_event_date": "2026-09-08",
+     "to_event_date": "2026-09-10",
+     "invited": true,
      "languages": [
       "jpn"
      ],
+     "presentation_type": "invited_oral_presentation",
      "rm:is_open_access": false,
      "identifiers": {
       "rm:research_project_id": [
@@ -4115,350 +3382,6 @@
        "label": "rm:research_project_id"
       }
      ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/49601804",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "49601804",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-03-30T10:02:42Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-03-30T10:02:42Z",
-     "presentation_title": {
-      "ja": "小型マイクロホンアレイと時空間2 次元スペクトルを利用した周方向の音源分離に関する考察"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "有泉千太"
-       },
-       {
-        "name": "鳥谷輝樹"
-       },
-       {
-        "name": "渡邉貫治"
-       },
-       {
-        "name": "坂本修一"
-       },
-       {
-        "name": "小澤賢司"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第153回（2025年春季）研究発表会"
-     },
-     "publication_date": "2025-03-17",
-     "from_event_date": "2025-03-17",
-     "to_event_date": "2025-03-19",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "poster_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "47329565"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/49601791",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "49601791",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-03-30T09:59:11Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-03-30T09:59:11Z",
-     "presentation_title": {
-      "ja": "骨導提示音による気導提示音抑圧のための振幅・位相条件の検討"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "幸田怜奈"
-       },
-       {
-        "name": "鵜木祐史"
-       },
-       {
-        "name": "小澤賢司"
-       },
-       {
-        "name": "鳥谷輝樹"
-       }
-      ]
-     },
-     "event": {
-      "ja": "情報処理学会第87回全国大会"
-     },
-     "publication_date": "2025-03-15",
-     "from_event_date": "2025-03-13",
-     "to_event_date": "2025-03-15",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "48253677"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253677",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/49601779",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "49601779",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-03-30T09:56:50Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-03-30T09:56:50Z",
-     "presentation_title": {
-      "ja": "音楽信号による打診の実現に向けた基礎的検討"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "清水唯衣"
-       },
-       {
-        "name": "鳥谷輝樹"
-       },
-       {
-        "name": "小澤賢司"
-       }
-      ]
-     },
-     "event": {
-      "ja": "情報処理学会第87回全国大会"
-     },
-     "publication_date": "2025-03-15",
-     "from_event_date": "2025-03-13",
-     "to_event_date": "2025-03-15",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "oral_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "48253682"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/48253682",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/49601770",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "49601770",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2025-03-30T09:55:40Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2025-03-30T09:55:40Z",
-     "presentation_title": {
-      "ja": "スパースベイズ推定による時空間スペクトルを用いた複数音源の到来方向推定に関する考察"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "有泉千太"
-       },
-       {
-        "name": "鳥谷輝樹"
-       },
-       {
-        "name": "小澤賢司"
-       }
-      ]
-     },
-     "event": {
-      "ja": "情報処理学会第87回全国大会"
-     },
-     "publication_date": "2025-03-15",
-     "from_event_date": "2025-03-13",
-     "to_event_date": "2025-03-15",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "oral_presentation",
-     "rm:is_open_access": false,
-     "identifiers": {
-      "rm:research_project_id": [
-       "47329565"
-      ]
-     },
-     "see_also": [
-      {
-       "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
-       "label": "rm:research_project_id"
-      }
-     ]
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/48253664",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "48253664",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2024-10-21T06:32:50Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2024-10-21T06:32:50Z",
-     "presentation_title": {
-      "ja": "Multimodal Sarcasm Analysis: Sarcastic Cues Capture from Both Emotional Polarity and Semantic Information",
-      "en": "Multimodal Sarcasm Analysis: Sarcastic Cues Capture from Both Emotional Polarity and Semantic Information"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "Ziwei Yang"
-       },
-       {
-        "name": "Jiajia Tang"
-       },
-       {
-        "name": "Feiwei Zhou"
-       },
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Kenji. Ozawa"
-       },
-       {
-        "name": "Wanzeng Kong"
-       }
-      ],
-      "en": [
-       {
-        "name": "Ziwei Yang"
-       },
-       {
-        "name": "Jiajia Tang"
-       },
-       {
-        "name": "Feiwei Zhou"
-       },
-       {
-        "name": "Teruki Toya"
-       },
-       {
-        "name": "Kenji. Ozawa"
-       },
-       {
-        "name": "Wanzeng Kong"
-       }
-      ]
-     },
-     "event": {
-      "ja": "FIT2024",
-      "en": "FIT2024"
-     },
-     "publication_date": "2024-09-06",
-     "from_event_date": "2024-09-04",
-     "to_event_date": "2024-09-06",
-     "invited": false,
-     "languages": [
-      "eng"
-     ],
-     "presentation_type": "oral_presentation",
-     "rm:is_open_access": false
-    },
-    {
-     "@id": "https://api.researchmap.jp/t-toya/presentations/48253645",
-     "@type": "presentations",
-     "@reverse": "https://api.researchmap.jp/t-toya/presentations",
-     "rm:id": "48253645",
-     "rm:user_id": "R000050523",
-     "display": "disclosed",
-     "major_achievement": false,
-     "rm:creator_id": "R000050523",
-     "rm:creator_type": "myself",
-     "rm:created": "2024-10-21T06:29:54Z",
-     "rm:modifier_id": "R000050523",
-     "rm:modifier_type": "myself",
-     "rm:modified": "2024-10-21T06:29:54Z",
-     "presentation_title": {
-      "ja": "開放耳における気導提示純音の骨導提示音による抑圧効果"
-     },
-     "presenters": {
-      "ja": [
-       {
-        "name": "幸田怜奈"
-       },
-       {
-        "name": "鵜木祐史"
-       },
-       {
-        "name": "小澤賢司"
-       },
-       {
-        "name": "鳥谷輝樹"
-       }
-      ]
-     },
-     "event": {
-      "ja": "日本音響学会第152回（2024年秋季）研究発表会"
-     },
-     "publication_date": "2024-09-05",
-     "from_event_date": "2024-09-03",
-     "to_event_date": "2024-09-05",
-     "invited": false,
-     "languages": [
-      "jpn"
-     ],
-     "presentation_type": "poster_presentation",
-     "rm:is_open_access": false
     }
    ]
   },
@@ -4683,7 +3606,7 @@
      "@reverse": "https://api.researchmap.jp/t-toya/research_projects",
      "rm:id": "48253677",
      "rm:user_id": "R000050523",
-     "identifiers_id_modified": "2026-04-01 05:39:37",
+     "identifiers_id_modified": "2026-12-07 13:11:22",
      "display": "disclosed",
      "major_achievement": true,
      "rm:creator_id": "R000050523",
@@ -4734,6 +3657,13 @@
       "national_grant_number": [
        "JP24K20791"
       ],
+      "rm:award_id": [
+       "55619955"
+      ],
+      "rm:published_paper_id": [
+       "55619840",
+       "55619831"
+      ],
       "rm:presentation_id": [
        "53162814",
        "51216999",
@@ -4745,6 +3675,18 @@
       {
        "@id": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-24K20791",
        "label": "kaken"
+      },
+      {
+       "label": "rm:awards",
+       "@id": "https://api.researchmap.jp/t-toya/awards/55619955"
+      },
+      {
+       "label": "rm:published_papers",
+       "@id": "https://api.researchmap.jp/t-toya/published_papers/55619840"
+      },
+      {
+       "label": "rm:published_papers",
+       "@id": "https://api.researchmap.jp/t-toya/published_papers/55619831"
       },
       {
        "label": "rm:presentations",
@@ -4770,7 +3712,7 @@
      "@reverse": "https://api.researchmap.jp/t-toya/research_projects",
      "rm:id": "48253706",
      "rm:user_id": "R000050523",
-     "identifiers_id_modified": "2026-08-28 06:42:16",
+     "identifiers_id_modified": "2026-12-07 13:01:50",
      "display": "disclosed",
      "major_achievement": true,
      "rm:creator_id": "R000050523",
@@ -4807,6 +3749,9 @@
       ],
       "rm:published_paper_id": [
        "48412020"
+      ],
+      "rm:presentation_id": [
+       "55619900"
       ]
      },
      "see_also": [
@@ -4817,6 +3762,10 @@
       {
        "label": "rm:published_papers",
        "@id": "https://api.researchmap.jp/t-toya/published_papers/48412020"
+      },
+      {
+       "label": "rm:presentations",
+       "@id": "https://api.researchmap.jp/t-toya/presentations/55619900"
       }
      ]
     },
@@ -4826,7 +3775,7 @@
      "@reverse": "https://api.researchmap.jp/t-toya/research_projects",
      "rm:id": "44397623",
      "rm:user_id": "R000050523",
-     "identifiers_id_modified": "2026-08-28 06:59:26",
+     "identifiers_id_modified": "2026-12-07 12:59:03",
      "display": "disclosed",
      "major_achievement": true,
      "rm:creator_id": "R000050523",
@@ -4862,6 +3811,7 @@
        "45584170"
       ],
       "rm:published_paper_id": [
+       "55619794",
        "51849616",
        "50583497",
        "50256746",
@@ -4875,6 +3825,8 @@
        "54766841"
       ],
       "rm:presentation_id": [
+       "55619891",
+       "55619885",
        "49601812",
        "45959889"
       ]
@@ -4883,6 +3835,10 @@
       {
        "label": "rm:awards",
        "@id": "https://api.researchmap.jp/t-toya/awards/45584170"
+      },
+      {
+       "label": "rm:published_papers",
+       "@id": "https://api.researchmap.jp/t-toya/published_papers/55619794"
       },
       {
        "label": "rm:published_papers",
@@ -4919,6 +3875,14 @@
       {
        "label": "rm:misc",
        "@id": "https://api.researchmap.jp/t-toya/misc/54766841"
+      },
+      {
+       "label": "rm:presentations",
+       "@id": "https://api.researchmap.jp/t-toya/presentations/55619891"
+      },
+      {
+       "label": "rm:presentations",
+       "@id": "https://api.researchmap.jp/t-toya/presentations/55619885"
       },
       {
        "label": "rm:presentations",

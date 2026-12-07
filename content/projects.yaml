@@ -66,6 +66,7 @@
       results:
         - year: "2023"
           venue: INTER-NOISE 2023
+          pub: "44323790"
           title:
             ja: 骨導音による気導音の抑圧効果
             en: Suppressing air-conducted sound with bone-conducted sound
@@ -84,6 +85,7 @@
               none for stationary noise, revealing broadband suppression as the key challenge.
         - year: "2024–2025"
           venue: {ja: 日本音響学会 研究発表会 ほか, en: ASJ meetings, etc.}
+          pub: ["48253645", "51216999"]
           title:
             ja: 開放耳・両耳提示への展開
             en: Extending to open ears and binaural presentation
@@ -96,7 +98,8 @@
               open, and examined setups and procedures of bone-conduction stimulation for suppressing binaurally
               presented sounds.
         - year: "2026"
-          venue: {ja: 国際会議（IEEE）, en: IEEE international conference}
+          venue: IEEE GCCE 2026
+          pub: "55619831"
           title:
             ja: 骨導と軟骨伝導による気導純音の知覚的抑圧の比較
             en: Bone- vs. cartilage-conducted secondary sounds
@@ -113,6 +116,7 @@
               measurements suggested that cancellation occurs mainly within the ear canal.
         - year: "2026"
           venue: APSIPA ASC 2026
+          pub: "55619840"
           title:
             ja: 知覚的相殺に基づく骨導・軟骨伝導の伝達特性推定（PCATE）
             en: Perceptual-Cancellation-based Auditory Transfer Estimation (PCATE)

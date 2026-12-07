@@ -1,6 +1,310 @@
 {
- "total_items": 54,
+ "total_items": 60,
  "items": [
+  {
+   "@id": "https://api.researchmap.jp/t-toya/presentations/55619900",
+   "@type": "presentations",
+   "@reverse": "https://api.researchmap.jp/t-toya/presentations",
+   "rm:id": "55619900",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": false,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T13:01:50Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T13:01:50Z",
+   "presentation_title": {
+    "ja": "自己聴取音再現に向けた選好型ベイズ最適化による聴覚スペクトル推定"
+   },
+   "presenters": {
+    "ja": [
+     {
+      "name": "清水唯衣"
+     },
+     {
+      "name": "小澤賢司"
+     },
+     {
+      "name": "鳥谷輝樹"
+     }
+    ]
+   },
+   "event": {
+    "ja": "日本音響学会第156回（2026年秋季）研究発表会"
+   },
+   "publication_date": "2026-09-10",
+   "from_event_date": "2026-09-08",
+   "to_event_date": "2026-09-10",
+   "invited": false,
+   "languages": [
+    "jpn"
+   ],
+   "presentation_type": "poster_presentation",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "rm:research_project_id": [
+     "48253706"
+    ]
+   },
+   "see_also": [
+    {
+     "@id": "https://api.researchmap.jp/t-toya/research_projects/48253706",
+     "label": "rm:research_project_id"
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/presentations/55619896",
+   "@type": "presentations",
+   "@reverse": "https://api.researchmap.jp/t-toya/presentations",
+   "rm:id": "55619896",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": false,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T13:00:20Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T13:00:20Z",
+   "presentation_title": {
+    "ja": "自己教師あり学習に基づく音声変換モデルを用いた骨導ささやき声の音質改善"
+   },
+   "presenters": {
+    "ja": [
+     {
+      "name": "草田晃彦"
+     },
+     {
+      "name": "小澤賢司"
+     },
+     {
+      "name": "鳥谷輝樹"
+     }
+    ]
+   },
+   "event": {
+    "ja": "日本音響学会第156回（2026年秋季）研究発表会"
+   },
+   "publication_date": "2026-09-09",
+   "from_event_date": "2026-09-08",
+   "to_event_date": "2026-09-10",
+   "invited": false,
+   "languages": [
+    "jpn"
+   ],
+   "presentation_type": "poster_presentation",
+   "rm:is_open_access": false
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/presentations/55619891",
+   "@type": "presentations",
+   "@reverse": "https://api.researchmap.jp/t-toya/presentations",
+   "rm:id": "55619891",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": false,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:59:03Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:59:03Z",
+   "presentation_title": {
+    "ja": "中耳機能評価のための静圧掃引下音響計測法の改良"
+   },
+   "presenters": {
+    "ja": [
+     {
+      "name": "清水圭吾"
+     },
+     {
+      "name": "小澤賢司"
+     },
+     {
+      "name": "鳥谷輝樹"
+     }
+    ]
+   },
+   "event": {
+    "ja": "日本音響学会第156回（2026年秋季）研究発表会"
+   },
+   "publication_date": "2026-09-09",
+   "from_event_date": "2026-09-08",
+   "to_event_date": "2026-09-10",
+   "invited": false,
+   "languages": [
+    "jpn"
+   ],
+   "presentation_type": "oral_presentation",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "rm:research_project_id": [
+     "44397623"
+    ]
+   },
+   "see_also": [
+    {
+     "@id": "https://api.researchmap.jp/t-toya/research_projects/44397623",
+     "label": "rm:research_project_id"
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/presentations/55619885",
+   "@type": "presentations",
+   "@reverse": "https://api.researchmap.jp/t-toya/presentations",
+   "rm:id": "55619885",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": true,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:57:44Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:57:47Z",
+   "presentation_title": {
+    "ja": "（招待講演）伝音難聴非侵襲診断に向けた耳内音響計測法開発の歩みと展望"
+   },
+   "presenters": {
+    "ja": [
+     {
+      "name": "鳥谷輝樹"
+     },
+     {
+      "name": "村越道生"
+     },
+     {
+      "name": "杉本寿史"
+     },
+     {
+      "name": "中島龍一"
+     },
+     {
+      "name": "武居渡"
+     }
+    ]
+   },
+   "event": {
+    "ja": "日本音響学会第156回（2026年秋季）研究発表会"
+   },
+   "publication_date": "2026-09-09",
+   "from_event_date": "2026-09-08",
+   "to_event_date": "2026-09-10",
+   "invited": true,
+   "languages": [
+    "jpn"
+   ],
+   "presentation_type": "invited_oral_presentation",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "rm:research_project_id": [
+     "44397623"
+    ]
+   },
+   "see_also": [
+    {
+     "@id": "https://api.researchmap.jp/t-toya/research_projects/44397623",
+     "label": "rm:research_project_id"
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/presentations/55619881",
+   "@type": "presentations",
+   "@reverse": "https://api.researchmap.jp/t-toya/presentations",
+   "rm:id": "55619881",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": false,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:56:01Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:56:01Z",
+   "presentation_title": {
+    "ja": "時空間スペクトル画像に対する欠損修復に基づく複数雑音抑圧に関する考察"
+   },
+   "presenters": {
+    "ja": [
+     {
+      "name": "両角有真"
+     },
+     {
+      "name": "鳥谷輝樹"
+     },
+     {
+      "name": "小澤賢司"
+     }
+    ]
+   },
+   "event": {
+    "ja": "日本音響学会第156回（2026年秋季）研究発表会"
+   },
+   "publication_date": "2026-09-08",
+   "from_event_date": "2026-09-08",
+   "to_event_date": "2026-09-10",
+   "invited": false,
+   "languages": [
+    "jpn"
+   ],
+   "presentation_type": "poster_presentation",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "rm:research_project_id": [
+     "47329565"
+    ]
+   },
+   "see_also": [
+    {
+     "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
+     "label": "rm:research_project_id"
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/presentations/55619879",
+   "@type": "presentations",
+   "@reverse": "https://api.researchmap.jp/t-toya/presentations",
+   "rm:id": "55619879",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": false,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:54:41Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:54:41Z",
+   "presentation_title": {
+    "ja": "刺激音の違いによるピッチと音色的高さの弁別閾の比較"
+   },
+   "presenters": {
+    "ja": [
+     {
+      "name": "森田翔太"
+     },
+     {
+      "name": "鳥谷輝樹"
+     }
+    ]
+   },
+   "event": {
+    "ja": "日本音響学会第156回（2026年秋季）研究発表会"
+   },
+   "publication_date": "2026-09-08",
+   "from_event_date": "2026-09-08",
+   "to_event_date": "2026-09-10",
+   "languages": [
+    "jpn"
+   ],
+   "presentation_type": "poster_presentation",
+   "rm:is_open_access": false
+  },
   {
    "@id": "https://api.researchmap.jp/t-toya/presentations/53164244",
    "@type": "presentations",

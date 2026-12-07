@@ -1,6 +1,608 @@
 {
- "total_items": 30,
+ "total_items": 38,
  "items": [
+  {
+   "@id": "https://api.researchmap.jp/t-toya/published_papers/55619840",
+   "@type": "published_papers",
+   "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+   "rm:id": "55619840",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": true,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:47:56Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:48:01Z",
+   "paper_title": {
+    "ja": "Preliminary study on estimating bone- and cartilage-conduction auditory transfer characteristics based on perceptual cancellation",
+    "en": "Preliminary study on estimating bone- and cartilage-conduction auditory transfer characteristics based on perceptual cancellation"
+   },
+   "authors": {
+    "ja": [
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Ayumu Miki"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ],
+    "en": [
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Ayumu Miki"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ]
+   },
+   "published_paper_owner_roles": [
+    "lead",
+    "corresponding"
+   ],
+   "publication_date": "2026-11-09",
+   "publication_name": {
+    "ja": "Proceedings of Annual Summit and Conference of Asia-Pacific Signal and Information Processing Association 2026 (APSIPA ASC 2026)",
+    "en": "Proceedings of Annual Summit and Conference of Asia-Pacific Signal and Information Processing Association 2026 (APSIPA ASC 2026)"
+   },
+   "starting_page": "1",
+   "ending_page": "6",
+   "languages": [
+    "eng"
+   ],
+   "referee": true,
+   "invited": false,
+   "published_paper_type": "international_conference_proceedings",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "rm:research_project_id": [
+     "48253677"
+    ]
+   },
+   "see_also": [
+    {
+     "@id": "https://api.researchmap.jp/t-toya/research_projects/48253677",
+     "label": "rm:research_project_id"
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/published_papers/55619831",
+   "@type": "published_papers",
+   "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+   "rm:id": "55619831",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": true,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:45:37Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:46:01Z",
+   "paper_title": {
+    "ja": "Comparison of perceptual suppression of air-conducted pure tones using bone- and cartilage-conducted secondary sounds",
+    "en": "Comparison of perceptual suppression of air-conducted pure tones using bone- and cartilage-conducted secondary sounds"
+   },
+   "authors": {
+    "ja": [
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Ayumu Miki"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ],
+    "en": [
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Ayumu Miki"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ]
+   },
+   "published_paper_owner_roles": [
+    "lead",
+    "corresponding"
+   ],
+   "publication_date": "2026-10-26",
+   "publication_name": {
+    "ja": "Proceedings of the 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE 2026)",
+    "en": "Proceedings of the 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE 2026)"
+   },
+   "starting_page": "1079",
+   "ending_page": "1080",
+   "languages": [
+    "eng"
+   ],
+   "referee": true,
+   "invited": false,
+   "published_paper_type": "international_conference_proceedings",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "rm:research_project_id": [
+     "48253677"
+    ]
+   },
+   "see_also": [
+    {
+     "@id": "https://api.researchmap.jp/t-toya/research_projects/48253677",
+     "label": "rm:research_project_id"
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/published_papers/55619794",
+   "@type": "published_papers",
+   "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+   "rm:id": "55619794",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": true,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:43:22Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:43:27Z",
+   "paper_title": {
+    "ja": "Wideband Frequency Impedance Measurement of the Middle Ear Under Sweeping Static Pressure",
+    "en": "Wideband Frequency Impedance Measurement of the Middle Ear Under Sweeping Static Pressure"
+   },
+   "authors": {
+    "ja": [
+     {
+      "name": "Keigo Shimizu"
+     },
+     {
+      "name": "Kenji Ozawa"
+     },
+     {
+      "name": "Teruki Toya"
+     }
+    ],
+    "en": [
+     {
+      "name": "Keigo Shimizu"
+     },
+     {
+      "name": "Kenji Ozawa"
+     },
+     {
+      "name": "Teruki Toya"
+     }
+    ]
+   },
+   "published_paper_owner_roles": [
+    "last",
+    "corresponding"
+   ],
+   "publication_date": "2026-10-26",
+   "publication_name": {
+    "ja": "Proceedings of the 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE 2026)",
+    "en": "Proceedings of the 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE 2026)"
+   },
+   "starting_page": "222",
+   "ending_page": "223",
+   "languages": [
+    "eng"
+   ],
+   "referee": true,
+   "invited": false,
+   "published_paper_type": "international_conference_proceedings",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "rm:research_project_id": [
+     "44397623"
+    ]
+   },
+   "see_also": [
+    {
+     "@id": "https://api.researchmap.jp/t-toya/research_projects/44397623",
+     "label": "rm:research_project_id"
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/published_papers/55619785",
+   "@type": "published_papers",
+   "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+   "rm:id": "55619785",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": true,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:40:10Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:40:15Z",
+   "paper_title": {
+    "ja": "Restoring Bone-Conducted Whispered Speech Using Self-supervised Voice Conversion with Pseudo Bone-Conduction Data Augmentation",
+    "en": "Restoring Bone-Conducted Whispered Speech Using Self-supervised Voice Conversion with Pseudo Bone-Conduction Data Augmentation"
+   },
+   "authors": {
+    "ja": [
+     {
+      "name": "Akihiko Kusada"
+     },
+     {
+      "name": "Kenji Ozawa"
+     },
+     {
+      "name": "Teruki Toya"
+     }
+    ],
+    "en": [
+     {
+      "name": "Akihiko Kusada"
+     },
+     {
+      "name": "Kenji Ozawa"
+     },
+     {
+      "name": "Teruki Toya"
+     }
+    ]
+   },
+   "published_paper_owner_roles": [
+    "last",
+    "corresponding"
+   ],
+   "publisher": {
+    "en": "Springer Nature Switzerland"
+   },
+   "publication_date": "2026-09-19",
+   "publication_name": {
+    "ja": "Speech and Computer (SPECOM 2026), Lecture Notes in Artificial Intelligence, A. Karpov and B. Gerazov, Eds. Springer",
+    "en": "Speech and Computer (SPECOM 2026), Lecture Notes in Artificial Intelligence, A. Karpov and B. Gerazov, Eds. Springer"
+   },
+   "volume": "16935",
+   "starting_page": "409",
+   "ending_page": "424",
+   "languages": [
+    "eng"
+   ],
+   "referee": true,
+   "invited": false,
+   "published_paper_type": "in_book",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "doi": [
+     "10.1007/978-3-032-37870-5_29"
+    ],
+    "issn": [
+     "0302-9743"
+    ],
+    "e_issn": [
+     "1611-3349"
+    ],
+    "isbn": [
+     "9783032378699",
+     "9783032378705"
+    ]
+   },
+   "see_also": [
+    {
+     "label": "doi",
+     "@id": "https://doi.org/10.1007/978-3-032-37870-5_29",
+     "is_downloadable": false
+    },
+    {
+     "@id": "https://link.springer.com/content/pdf/10.1007/978-3-032-37870-5_29",
+     "label": "url",
+     "is_downloadable": false
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/published_papers/55619780",
+   "@type": "published_papers",
+   "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+   "rm:id": "55619780",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": false,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:38:08Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:38:48Z",
+   "paper_title": {
+    "ja": "Multiple Noise Suppression via Spatiotemporal Spectral Image Inpainting",
+    "en": "Multiple Noise Suppression via Spatiotemporal Spectral Image Inpainting"
+   },
+   "authors": {
+    "ja": [
+     {
+      "name": "Yuma Morozumi"
+     },
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ],
+    "en": [
+     {
+      "name": "Yuma Morozumi"
+     },
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ]
+   },
+   "publisher": {
+    "en": "Springer Nature Switzerland"
+   },
+   "publication_date": "2026-09-19",
+   "publication_name": {
+    "ja": "Speech and Computer (SPECOM 2026), Lecture Notes in Artificial Intelligence, A. Karpov and B. Gerazov, Eds. Springer",
+    "en": "Speech and Computer (SPECOM 2026), Lecture Notes in Artificial Intelligence, A. Karpov and B. Gerazov, Eds. Springer"
+   },
+   "starting_page": "441",
+   "ending_page": "452",
+   "published_paper_type": "in_book",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "doi": [
+     "10.1007/978-3-032-37870-5_31"
+    ],
+    "issn": [
+     "0302-9743"
+    ],
+    "e_issn": [
+     "1611-3349"
+    ],
+    "isbn": [
+     "9783032378699",
+     "9783032378705"
+    ]
+   },
+   "see_also": [
+    {
+     "label": "doi",
+     "@id": "https://doi.org/10.1007/978-3-032-37870-5_31",
+     "is_downloadable": false
+    },
+    {
+     "@id": "https://link.springer.com/content/pdf/10.1007/978-3-032-37870-5_31",
+     "label": "url",
+     "is_downloadable": false
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/published_papers/55619768",
+   "@type": "published_papers",
+   "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+   "rm:id": "55619768",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": false,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:32:34Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:34:31Z",
+   "paper_title": {
+    "ja": "Noise suppression using phase-aware spatiotemporal spectral image restoration",
+    "en": "Noise suppression using phase-aware spatiotemporal spectral image restoration"
+   },
+   "authors": {
+    "ja": [
+     {
+      "name": "Yuma Morozumi"
+     },
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ],
+    "en": [
+     {
+      "name": "Yuma Morozumi"
+     },
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ]
+   },
+   "publication_date": "2026-09-05",
+   "publication_name": {
+    "ja": "Proceedings of the 15th IEEE International Conference on Consumer Electronics (ICCE Berlin 2026)",
+    "en": "Proceedings of the 15th IEEE International Conference on Consumer Electronics (ICCE Berlin 2026)"
+   },
+   "starting_page": "1",
+   "ending_page": "8",
+   "languages": [
+    "eng"
+   ],
+   "referee": true,
+   "invited": false,
+   "published_paper_type": "international_conference_proceedings",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "rm:research_project_id": [
+     "47329565"
+    ]
+   },
+   "see_also": [
+    {
+     "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
+     "label": "rm:research_project_id"
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/published_papers/55619771",
+   "@type": "published_papers",
+   "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+   "rm:id": "55619771",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": false,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:33:48Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:33:48Z",
+   "paper_title": {
+    "en": "Does Fewer Mean Worse? Noise Suppression with Four Microphones via Spectral Image Inpainting"
+   },
+   "authors": {
+    "en": [
+     {
+      "name": "Yuma Morozumi"
+     },
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ]
+   },
+   "publisher": {
+    "en": "IEEE"
+   },
+   "publication_date": "2026-09",
+   "publication_name": {
+    "en": "2026 19th International Workshop on Acoustic Signal Enhancement (IWAENC)"
+   },
+   "starting_page": "1",
+   "ending_page": "5",
+   "languages": [
+    "eng"
+   ],
+   "referee": true,
+   "invited": false,
+   "published_paper_type": "international_conference_proceedings",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "doi": [
+     "10.1109/iwaenc71538.2026.11798074"
+    ],
+    "rm:research_project_id": [
+     "47329565"
+    ]
+   },
+   "see_also": [
+    {
+     "label": "doi",
+     "@id": "https://doi.org/10.1109/iwaenc71538.2026.11798074",
+     "is_downloadable": false
+    },
+    {
+     "@id": "http://xplorestaging.ieee.org/ielx8/11797985/11798003/11798074.pdf?arnumber=11798074",
+     "label": "url",
+     "is_downloadable": false
+    },
+    {
+     "@id": "https://api.researchmap.jp/t-toya/research_projects/47329565",
+     "label": "rm:research_project_id"
+    }
+   ]
+  },
+  {
+   "@id": "https://api.researchmap.jp/t-toya/published_papers/55619759",
+   "@type": "published_papers",
+   "@reverse": "https://api.researchmap.jp/t-toya/published_papers",
+   "rm:id": "55619759",
+   "rm:user_id": "R000050523",
+   "display": "disclosed",
+   "major_achievement": false,
+   "rm:creator_id": "R000050523",
+   "rm:creator_type": "myself",
+   "rm:created": "2026-12-07T12:29:22Z",
+   "rm:modifier_id": "R000050523",
+   "rm:modifier_type": "myself",
+   "rm:modified": "2026-12-07T12:32:50Z",
+   "paper_title": {
+    "en": "Deep Radar Bird's-Eye View Localization via SE(2)-Consistent Data Augmentation and Spatial Pose Constraints"
+   },
+   "authors": {
+    "en": [
+     {
+      "name": "Zhi Zhang"
+     },
+     {
+      "name": "Chenxin Fang"
+     },
+     {
+      "name": "Teruki Toya"
+     },
+     {
+      "name": "Zhihao Zhan"
+     },
+     {
+      "name": "Wanzeng Kong"
+     },
+     {
+      "name": "Kenji Ozawa"
+     }
+    ]
+   },
+   "publisher": {
+    "en": "IEEE"
+   },
+   "publication_date": "2026-07",
+   "publication_name": {
+    "en": "2026 IEEE 9th International Conference on Big Data and Artificial Intelligence (BDAI)"
+   },
+   "starting_page": "346",
+   "ending_page": "351",
+   "languages": [
+    "eng"
+   ],
+   "referee": true,
+   "invited": false,
+   "published_paper_type": "international_conference_proceedings",
+   "rm:is_open_access": false,
+   "identifiers": {
+    "doi": [
+     "10.1109/bdai70753.2026.11655180"
+    ]
+   },
+   "see_also": [
+    {
+     "label": "doi",
+     "@id": "https://doi.org/10.1109/bdai70753.2026.11655180",
+     "is_downloadable": false
+    },
+    {
+     "@id": "http://xplorestaging.ieee.org/ielx8/11655024/11655092/11655180.pdf?arnumber=11655180",
+     "label": "url",
+     "is_downloadable": false
+    }
+   ]
+  },
   {
    "@id": "https://api.researchmap.jp/t-toya/published_papers/54765849",
    "@type": "published_papers",
@@ -8,13 +610,13 @@
    "rm:id": "54765849",
    "rm:user_id": "R000050523",
    "display": "disclosed",
-   "major_achievement": true,
+   "major_achievement": false,
    "rm:creator_id": "R000050523",
    "rm:creator_type": "myself",
    "rm:created": "2026-08-28T05:41:31Z",
    "rm:modifier_id": "R000050523",
    "rm:modifier_type": "myself",
-   "rm:modified": "2026-08-28T06:57:39Z",
+   "rm:modified": "2026-12-07T12:43:33Z",
    "paper_title": {
     "en": "MBCTN: A Multi-band Convolutional Tensor Network for Speech Imagery EEG Decoding"
    },

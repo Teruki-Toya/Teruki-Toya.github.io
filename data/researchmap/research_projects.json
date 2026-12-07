@@ -7,7 +7,7 @@
    "@reverse": "https://api.researchmap.jp/t-toya/research_projects",
    "rm:id": "47329565",
    "rm:user_id": "R000050523",
-   "identifiers_id_modified": "2026-08-28 06:57:53",
+   "identifiers_id_modified": "2026-12-07 12:56:02",
    "display": "disclosed",
    "major_achievement": false,
    "rm:creator_id": "ai:assign_based_internal_feeds",
@@ -67,6 +67,8 @@
      "JP24K02958"
     ],
     "rm:published_paper_id": [
+     "55619768",
+     "55619771",
      "54765811",
      "51526119",
      "51526071",
@@ -77,6 +79,7 @@
      "50556332"
     ],
     "rm:presentation_id": [
+     "55619881",
      "53164222",
      "53164195",
      "51216972",
@@ -91,6 +94,14 @@
     {
      "label": "kaken",
      "@id": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-24K02958"
+    },
+    {
+     "label": "rm:published_papers",
+     "@id": "https://api.researchmap.jp/t-toya/published_papers/55619768"
+    },
+    {
+     "label": "rm:published_papers",
+     "@id": "https://api.researchmap.jp/t-toya/published_papers/55619771"
     },
     {
      "label": "rm:published_papers",
@@ -115,6 +126,10 @@
     {
      "label": "rm:misc",
      "@id": "https://api.researchmap.jp/t-toya/misc/50556332"
+    },
+    {
+     "label": "rm:presentations",
+     "@id": "https://api.researchmap.jp/t-toya/presentations/55619881"
     },
     {
      "label": "rm:presentations",
@@ -256,7 +271,7 @@
    "@reverse": "https://api.researchmap.jp/t-toya/research_projects",
    "rm:id": "48253677",
    "rm:user_id": "R000050523",
-   "identifiers_id_modified": "2026-04-01 05:39:37",
+   "identifiers_id_modified": "2026-12-07 13:11:22",
    "display": "disclosed",
    "major_achievement": true,
    "rm:creator_id": "R000050523",
@@ -307,6 +322,13 @@
     "national_grant_number": [
      "JP24K20791"
     ],
+    "rm:award_id": [
+     "55619955"
+    ],
+    "rm:published_paper_id": [
+     "55619840",
+     "55619831"
+    ],
     "rm:presentation_id": [
      "53162814",
      "51216999",
@@ -318,6 +340,18 @@
     {
      "@id": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-24K20791",
      "label": "kaken"
+    },
+    {
+     "label": "rm:awards",
+     "@id": "https://api.researchmap.jp/t-toya/awards/55619955"
+    },
+    {
+     "label": "rm:published_papers",
+     "@id": "https://api.researchmap.jp/t-toya/published_papers/55619840"
+    },
+    {
+     "label": "rm:published_papers",
+     "@id": "https://api.researchmap.jp/t-toya/published_papers/55619831"
     },
     {
      "label": "rm:presentations",
@@ -343,7 +377,7 @@
    "@reverse": "https://api.researchmap.jp/t-toya/research_projects",
    "rm:id": "48253706",
    "rm:user_id": "R000050523",
-   "identifiers_id_modified": "2026-08-28 06:42:16",
+   "identifiers_id_modified": "2026-12-07 13:01:50",
    "display": "disclosed",
    "major_achievement": true,
    "rm:creator_id": "R000050523",
@@ -380,6 +414,9 @@
     ],
     "rm:published_paper_id": [
      "48412020"
+    ],
+    "rm:presentation_id": [
+     "55619900"
     ]
    },
    "see_also": [
@@ -390,6 +427,10 @@
     {
      "label": "rm:published_papers",
      "@id": "https://api.researchmap.jp/t-toya/published_papers/48412020"
+    },
+    {
+     "label": "rm:presentations",
+     "@id": "https://api.researchmap.jp/t-toya/presentations/55619900"
     }
    ]
   },
@@ -399,7 +440,7 @@
    "@reverse": "https://api.researchmap.jp/t-toya/research_projects",
    "rm:id": "44397623",
    "rm:user_id": "R000050523",
-   "identifiers_id_modified": "2026-08-28 06:59:26",
+   "identifiers_id_modified": "2026-12-07 12:59:03",
    "display": "disclosed",
    "major_achievement": true,
    "rm:creator_id": "R000050523",
@@ -435,6 +476,7 @@
      "45584170"
     ],
     "rm:published_paper_id": [
+     "55619794",
      "51849616",
      "50583497",
      "50256746",
@@ -448,6 +490,8 @@
      "54766841"
     ],
     "rm:presentation_id": [
+     "55619891",
+     "55619885",
      "49601812",
      "45959889"
     ]
@@ -456,6 +500,10 @@
     {
      "label": "rm:awards",
      "@id": "https://api.researchmap.jp/t-toya/awards/45584170"
+    },
+    {
+     "label": "rm:published_papers",
+     "@id": "https://api.researchmap.jp/t-toya/published_papers/55619794"
     },
     {
      "label": "rm:published_papers",
@@ -492,6 +540,14 @@
     {
      "label": "rm:misc",
      "@id": "https://api.researchmap.jp/t-toya/misc/54766841"
+    },
+    {
+     "label": "rm:presentations",
+     "@id": "https://api.researchmap.jp/t-toya/presentations/55619891"
+    },
+    {
+     "label": "rm:presentations",
+     "@id": "https://api.researchmap.jp/t-toya/presentations/55619885"
     },
     {
      "label": "rm:presentations",

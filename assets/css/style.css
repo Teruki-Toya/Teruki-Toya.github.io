@@ -196,6 +196,8 @@ a.news-text:hover{color:var(--white)}
 .result-venue{font-size:13px;color:var(--muted)}
 .result h3{margin:6px 0 10px;font-size:18px}
 .result p{margin:0}
+.result-pub{margin-top:12px !important;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.result-pub strong{color:var(--text)}
 .result-fig{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 12px !important}
 .result-fig .v{font-family:var(--font-en);font-weight:700;font-size:30px;line-height:1.1;color:var(--white)}
 .result-fig .l{font-size:13px;color:var(--muted)}

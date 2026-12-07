@@ -38,6 +38,10 @@
             <h3>{{ L(r.title, lang)|jpc }}</h3>
             {% if r.figure %}<p class="result-fig"><span class="v">{{ r.figure.value }}</span><span class="l">{{ L(r.figure.label, lang) }}</span></p>{% endif %}
             <p>{{ L(r.text, lang) }}</p>
+            {% set pubs = (r.pub if r.pub is not string else [r.pub]) if r.pub else [] %}
+            {% for pid in pubs if pid in items_by_id %}{% set it = items_by_id[pid] %}
+            <p class="result-pub">{{ it['cite_' ~ lang] }}{% for l in it.links %} <a class="pub-link" href="{{ l.url }}" rel="noopener">{{ l.label }} ↗</a>{% endfor %}</p>
+            {% endfor %}
           </li>
           {% endfor %}
         </ol>
