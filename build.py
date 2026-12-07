@@ -104,11 +104,23 @@ def L(d, lang, fallback=True):
     if d is None or not isinstance(d, (dict, str, list)):
         return ""
     if isinstance(d, (str, list)):
-        return d
+        return _fix_folded(d)
     v = d.get(lang)
     if (v is None or v == "" or v == []) and fallback:
         v = d.get("ja") if lang == "en" else d.get("en")
-    return v if v is not None else ""
+    return _fix_folded(v) if v is not None else ""
+
+
+_FOLD_RE = re.compile(r"(?<=[、。，．！？」』）])[ \t\n]+(?=[\u3040-\u30ff\u3400-\u9fff\uff00-\uffef「『（])")
+
+
+def _fix_folded(v):
+    """YAML の折り返し（>-）で日本語の行末に入る余分な空白を取り除く。"""
+    if isinstance(v, str):
+        return _FOLD_RE.sub("", v)
+    if isinstance(v, list):
+        return [_fix_folded(x) for x in v]
+    return v
 
 
 def jp(text):
@@ -145,6 +157,35 @@ def jpc(text):
         inner = "<wbr>".join(html.escape(x, quote=False) for x in _BUDOUX.parse(c))
         out.append(f'<span class="kc">{inner}</span>')
     return Markup('<span class="kp">' + "<wbr>".join(out) + "</span>")
+
+
+_SKIP_TAGS = ("script", "style", "title", "textarea", "pre", "code")
+_TAG_RE = re.compile(r"(<[^>]+>)")
+
+
+def wrap_ja_html(doc):
+    """出力HTML全体の日本語テキストに、文節の切れ目ごとに <wbr> を入れる。
+
+    CSS 側で本文全体に word-break: keep-all を指定しているので、日本語は
+    「文節の切れ目・空白・句読点」でだけ改行され、単語の途中（「助|教」など）では改行されない。
+    テンプレートや YAML の文言を変えても、ビルドのたびに自動で適用される。
+    """
+    if _BUDOUX is None or "<body" not in doc:
+        return doc
+    head, body = doc.split("<body", 1)
+    parts = _TAG_RE.split(body)
+    skip = 0
+    for k, part in enumerate(parts):
+        if part.startswith("<"):
+            m = re.match(r"<(/?)([a-zA-Z0-9]+)", part)
+            if m and m.group(2).lower() in _SKIP_TAGS:
+                skip += -1 if m.group(1) else 1
+            continue
+        if skip or not CJK.search(part):
+            continue
+        text = html.unescape(part)
+        parts[k] = "<wbr>".join(html.escape(c, quote=False) for c in _BUDOUX.parse(text))
+    return head + "<body" + "".join(parts)
 
 
 def esc(s):
@@ -498,6 +539,7 @@ def main():
                 lang=lang, t=T[lang], site=ctx.site, root=root, home=root + prefix if lang == "en" else root,
                 lang_root=root + prefix, alt_href=(root + other), path=path, today=today, projects=projects,
                 proj_by_slug=proj_by_slug, **kw)
+            html_ = wrap_ja_html(html_)
             out = OUT / path
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(html_, encoding="utf-8")

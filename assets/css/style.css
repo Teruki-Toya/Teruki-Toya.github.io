@@ -26,7 +26,7 @@ h1,h2,h3{color:var(--white);line-height:1.35}
 .muted{color:var(--muted)}
 /* 日本語の改行制御：build.py の jp フィルタが文節の切れ目に <wbr> を入れ、
    文節の途中（「助|教」「音響技|術」など）では改行しないようにする */
-.kp{word-break:keep-all;overflow-wrap:anywhere}
+body,.kp{word-break:keep-all;overflow-wrap:anywhere}
 .kc{display:inline-block}  /* jpc フィルタ：読点で区切った節 */
 p,li,dd{text-wrap:pretty}
 .note{color:var(--muted);font-size:14px}
@@ -52,7 +52,8 @@ p,li,dd{text-wrap:pretty}
 .hero h1{margin:12px 0 22px;font-family:var(--font-en);font-weight:700;font-size:clamp(34px,5vw,60px);line-height:1.1;letter-spacing:-.01em}
 .hl{display:inline-block}  /* 見出しの1行分 */
 .hero-row{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:center;justify-content:space-between}
-.lead{margin:0;font-size:18px;color:var(--text-2);flex:1 1 520px;min-width:0}
+.lead{margin:0;font-size:18px;color:var(--text-2)}
+.hero-row .lead{flex:1 1 520px;min-width:0}
 .hero-id{flex:0 1 440px;display:flex;gap:18px;align-items:center;color:var(--text-2);font-size:14px;line-height:1.7}
 .hero-id:hover{text-decoration:none;color:var(--text)}
 .hero-id img{width:104px;height:104px;border-radius:50%;object-fit:cover;border:2px solid var(--line-2)}
@@ -184,6 +185,20 @@ a.news-text:hover{color:var(--white)}
 .cv dt{color:var(--muted);font-family:var(--font-en)}
 .cv dd{margin:0}
 .plain{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px}
+
+/* results timeline (project page) */
+.results{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:18px;position:relative}
+.results::before{content:"";position:absolute;left:7px;top:12px;bottom:12px;width:2px;background:var(--line-2)}
+.result{position:relative;padding:22px 26px 22px 26px;margin-left:30px;background:var(--surface);border:1px solid #36363A;border-radius:var(--radius-m)}
+.result::before{content:"";position:absolute;left:-30px;top:28px;width:16px;height:16px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.result-head{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.result-year{font-family:var(--font-en);font-weight:700;font-size:18px;color:var(--accent-text)}
+.result-venue{font-size:13px;color:var(--muted)}
+.result h3{margin:6px 0 10px;font-size:18px}
+.result p{margin:0}
+.result-fig{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 12px !important}
+.result-fig .v{font-family:var(--font-en);font-weight:700;font-size:30px;line-height:1.1;color:var(--white)}
+.result-fig .l{font-size:13px;color:var(--muted)}
 
 /* footer */
 .site-footer{background:var(--bg-2);border-top:1px solid #2C2C2F;color:var(--text-2)}

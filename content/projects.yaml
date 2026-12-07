@@ -17,8 +17,8 @@
     ja: 耳を塞がずに、不要な音を消し、必要な音を届ける
     en: Suppress what you don't need, deliver what you do — without covering the ears
   subtitle:
-    ja: 知覚的相殺に基づく両耳骨導伝達特性推定による耳開放型広帯域音響制御
-    en: Open-ear wideband acoustic control via binaural bone-conduction transfer estimation based on perceptual cancellation
+    ja: 骨導デバイスを用いた耳開放型騒音抑圧
+    en: Open-ear noise suppression using bone-conduction devices
   funding:
     ja: 科研費 若手研究（研究代表）
     en: JSPS KAKENHI Grant-in-Aid for Early-Career Scientists (PI)
@@ -26,17 +26,17 @@
   image_alt:
     ja: 骨導・軟骨導デバイスで不要な音を逆相で抑圧し、必要な音を同相で増幅する耳開放型音響制御の概念図
     en: Concept of open-ear acoustic control in which a bone/cartilage-conduction device cancels unwanted sound in antiphase and amplifies wanted sound in phase
-  tags: {ja: [骨導音, 知覚的相殺, open-ear ANC, 軟骨伝導], en: [Bone conduction, Perceptual cancellation, Open-ear ANC, Cartilage conduction]}
+  tags: {ja: [骨導音, 軟骨伝導, 知覚的相殺, open-ear ANC], en: [Bone conduction, Cartilage conduction, Perceptual cancellation, Open-ear ANC]}
   summary:
     ja: >-
-      骨導デバイスから二次音を与え、耳を開放したまま外界からの不要な音を抑圧し、必要な音を強調する。
-      直接観測できない骨導伝達特性を、ラウドネスが最小となる「知覚的相殺」と外耳道内の音響計測を融合して推定し、
-      両耳・広帯域の音響制御をめざす。
+      骨導・軟骨導デバイスから振幅と位相を調整した二次音を与え、耳を塞がずに外から届く音を打ち消す。
+      気導音と骨導音が聴覚系の中で打ち消し合う「知覚的相殺」の現象を手がかりに、
+      純音でおよそ10 dB、複合音で5–6 dBの抑圧を実現してきた。
     en: >-
-      Using secondary sounds from a bone-conduction device, we aim to suppress unwanted external sounds and emphasize
-      wanted ones while leaving the ears open. Bone-conduction transfer characteristics that cannot be observed directly
-      are estimated by fusing "perceptual cancellation" (minimizing loudness) with in-ear acoustic measurements, toward
-      binaural, wideband acoustic control.
+      By presenting secondary sounds with adjusted amplitude and phase through bone- or cartilage-conduction devices,
+      we cancel external sounds without covering the ears. Building on "perceptual cancellation" — air- and
+      bone-conducted sounds cancelling each other within the auditory system — we have achieved about 10 dB of
+      suppression for pure tones and 5–6 dB for complex tones.
   sections:
     - heading: {ja: 背景, en: Background}
       body:
@@ -55,46 +55,80 @@
           occluding the ear canal, but its perception involves several pathways that are hard to observe directly
           (ear-canal radiation, ossicular inertia, cochlear compression), and stimulation on one side also reaches the
           other ear (cross-talk).
-    - heading: {ja: これまでの成果と問い, en: Progress and research question}
-      body:
+    - heading: {ja: これまでの成果, en: Results so far}
+      intro:
         ja: >-
-          これまでに、骨導二次音の振幅・位相を調整して知覚的な音の大きさ（ラウドネス）が最小となる条件を求める
-          「知覚的相殺」により、250–4000 Hz の純音および複合音の抑圧に成功した。一方、有限個の周波数で得た条件を
-          独立に内挿するだけでは、広帯域定常音の十分な抑圧には至らなかった。そこで、知覚的相殺から得られる
-          「疎だが知覚結果を直接反映する情報」と、外耳道内の音響計測から得られる「密だが観測可能な経路に限られる情報」を
-          融合することで、クロストークと直接観測困難な経路を含む両耳骨導系の広帯域複素特性を推定できるか、を問う。
+          知覚的相殺の条件を聴取実験で求め、それをもとに二次音を設計するという方針で、
+          骨導による気導音抑圧の効果を段階的に高めてきた。
         en: >-
-          Using "perceptual cancellation" — adjusting the amplitude and phase of a bone-conducted secondary sound so that
-          perceived loudness is minimized — we have achieved suppression of pure and complex tones between 250 and 4000 Hz.
-          However, interpolating conditions obtained at a few frequencies was not enough to suppress wideband stationary
-          noise. We therefore ask whether fusing sparse psychophysical information from perceptual cancellation with dense
-          in-ear acoustic measurements can estimate the wideband complex characteristics of the binaural bone-conduction
-          system, including cross-talk and pathways that cannot be observed directly.
-    - heading: {ja: アプローチ, en: Approach}
-      image: assets/img/projects/wakate_steps.jpg
-      image_alt: {ja: 相殺点探索から複素応答点、複素モデル推定、未測定点での検証に至る広帯域複素特性推定のステップ, en: Steps of wideband complex-characteristic estimation from cancellation search to validation at unmeasured frequencies}
-      list:
-        ja:
-          - 両耳知覚的相殺条件の取得：選好型ベイズ最適化により、同側・交差経路の影響を含む相殺条件を少ない聴取回数で効率よく求める。
-          - 知覚・音響情報融合による両耳広帯域複素特性推定：外耳道内プローブマイクロホンで計測した密な複素情報と融合し、位相連続性・因果性を満たす FIR モデルとして推定する。
-          - 未観測条件に対する予測性能と制御限界の解明：純音・複合音・帯域制限雑音・広帯域定常雑音について抑圧量と抑圧帯域を定量化する。
-        en:
-          - Binaural perceptual-cancellation conditions are acquired efficiently with preference-based Bayesian optimization, including ipsilateral and cross-talk pathways.
-          - Sparse perceptual data are fused with dense complex responses measured by in-ear probe microphones to estimate a causal, phase-continuous FIR model of the binaural system.
-          - Suppression level and bandwidth are quantified for pure tones, complex tones, band-limited and wideband stationary noise, clarifying the conditions and limits of open-ear wideband control.
-    - heading: {ja: 独自性, en: Originality}
-      body:
-        ja: >-
-          従来の能動騒音制御（ANC）や open-ear ANC は物理的に観測できる音圧を制御対象とする。本研究は、物理センサを置けない
-          聴覚末梢内部を実効的な制御点とみなし、知覚的相殺そのものを伝達系推定の観測原理として用いる点に独自性がある。
-          観測が容易な軟骨伝導を参照系として使いながら、物理計測だけでは完結しない骨導を主対象とすることで、
-          ヒト骨導伝達過程を知覚側から捉える新たな方法論を創出する。
-        en: >-
-          Conventional active noise control (ANC), including open-ear ANC, controls physically observable sound pressure.
-          This project instead treats the inside of the auditory periphery — where no sensor can be placed — as the effective
-          control point, and uses perceptual cancellation itself as the observation principle for system estimation. Using
-          cartilage conduction (whose main components are observable in the ear canal) as a reference, it creates a new
-          methodology for capturing human bone-conduction transmission from the perceptual side.
+          We have measured perceptual-cancellation conditions in listening experiments and designed secondary sounds
+          from them, step by step improving the suppression of air-conducted sound by bone conduction.
+      results:
+        - year: "2023"
+          venue: INTER-NOISE 2023
+          title:
+            ja: 骨導音による気導音の抑圧効果
+            en: Suppressing air-conducted sound with bone-conducted sound
+          figure: {value: "≈ 5 dB", label: {ja: 純音の抑圧量（平均）, en: mean suppression, pure tones}}
+          text:
+            ja: >-
+              250–8000 Hz の6周波数について、気導純音を最もよく抑圧する骨導純音の振幅・位相を極限法で求め、
+              平均約5 dBの抑圧を確認した。最適な振幅には大きな個人差がある一方、位相には参加者に共通する傾向がみられた。
+              個人ごとに設計した補償フィルタでは複合音で約1 dBにとどまり、定常雑音はほとんど抑圧できず、
+              広帯域化が課題として明らかになった。
+            en: >-
+              For six frequencies between 250 and 8000 Hz, the amplitude and phase of bone-conducted tones that best
+              suppress air-conducted tones were determined with the method of limits, giving about 5 dB of suppression
+              on average. Optimal amplitudes varied widely across listeners, whereas phases showed a common trend.
+              Participant-specific compensation filters, however, gave only about 1 dB for complex tones and almost
+              none for stationary noise, revealing broadband suppression as the key challenge.
+        - year: "2024–2025"
+          venue: {ja: 日本音響学会 研究発表会 ほか, en: ASJ meetings, etc.}
+          title:
+            ja: 開放耳・両耳提示への展開
+            en: Extending to open ears and binaural presentation
+          text:
+            ja: >-
+              耳を塞がない開放耳の条件でも、骨導提示音によって気導純音を抑圧できることを示した。
+              さらに、両耳に提示される気導音を抑圧するための骨導刺激の提示方式・手順を検討した。
+            en: >-
+              We showed that air-conducted tones can also be suppressed by bone-conducted sound when the ears are left
+              open, and examined setups and procedures of bone-conduction stimulation for suppressing binaurally
+              presented sounds.
+        - year: "2026"
+          venue: {ja: 国際会議（IEEE）, en: IEEE international conference}
+          title:
+            ja: 骨導と軟骨伝導による気導純音の知覚的抑圧の比較
+            en: Bone- vs. cartilage-conducted secondary sounds
+          figure: {value: "8.6 / 9.5 dB", label: {ja: 純音の抑圧量（骨導 / 軟骨伝導）, en: "pure tones, BC / CC"}}
+          text:
+            ja: >-
+              片耳の気導純音（250–4000 Hz）に対し、骨導・軟骨伝導の二次音の振幅と位相を調整して、
+              平均で骨導 8.6 dB、軟骨伝導 9.5 dB の抑圧を得た。1 kHz 以上では両者はほぼ同等で、
+              低域では軟骨伝導が 1.6–3.5 dB 上回った。外耳道内の音圧計測から、相殺は主に外耳道内で生じていることが示唆された。
+            en: >-
+              For monaural air-conducted tones (250–4000 Hz), adjusting the amplitude and phase of bone- and
+              cartilage-conducted secondary sounds yielded mean suppression of 8.6 dB (BC) and 9.5 dB (CC). Above 1 kHz
+              the two were nearly identical; at low frequencies CC was 1.6–3.5 dB better. Ear-canal sound-pressure
+              measurements suggested that cancellation occurs mainly within the ear canal.
+        - year: "2026"
+          venue: APSIPA ASC 2026
+          title:
+            ja: 知覚的相殺に基づく骨導・軟骨伝導の伝達特性推定（PCATE）
+            en: Perceptual-Cancellation-based Auditory Transfer Estimation (PCATE)
+          figure: {value: "5–6 dB", label: {ja: 複合音の抑圧量（フィルタ適用）, en: "complex tones, with filters"}}
+          text:
+            ja: >-
+              知覚的相殺を「騒音を消す技術」としてだけでなく、骨導・軟骨伝導の聴覚伝達特性を推定する手段として捉え直す
+              枠組み PCATE を提案した。5周波数で求めた相殺条件を補間して広帯域の特性を推定したところ、骨導ではU字型の利得特性、
+              軟骨伝導では平坦な特性が得られ、個人差の現れ方も周波数によって異なった。推定した特性から設計したフィルタにより、
+              純音で約5–10 dB、複合音で約5–6 dBの抑圧を達成した。
+            en: >-
+              We proposed PCATE, a framework that treats perceptual cancellation not only as a way to cancel noise but as
+              a means of estimating bone- and cartilage-conduction auditory transfer characteristics. Interpolating
+              cancellation conditions at five frequencies revealed a U-shaped gain characteristic for BC and a flatter one
+              for CC, with frequency-dependent individual differences. Filters designed from the estimates achieved
+              about 5–10 dB suppression for pure tones and 5–6 dB for complex tones.
   grants: ["48253677"]
   match: "(骨導|軟骨|bone[- ]conduct|cartilage).{0,40}(抑圧|相殺|suppress|cancell|騒音|noise)|(抑圧|suppress).{0,40}(骨導|bone)"
 

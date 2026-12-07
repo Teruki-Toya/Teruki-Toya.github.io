@@ -28,7 +28,20 @@
     <section class="psec">
       <h2>{{ L(s.heading, lang)|jp }}</h2>
       <div class="psec-content">
+        {% if s.intro %}<p>{{ L(s.intro, lang) }}</p>{% endif %}
         {% if s.body %}<p>{{ L(s.body, lang) }}</p>{% endif %}
+        {% if s.results %}
+        <ol class="results">
+          {% for r in s.results %}
+          <li class="result">
+            <div class="result-head"><span class="result-year">{{ r.year }}</span><span class="result-venue">{{ L(r.venue, lang) }}</span></div>
+            <h3>{{ L(r.title, lang)|jpc }}</h3>
+            {% if r.figure %}<p class="result-fig"><span class="v">{{ r.figure.value }}</span><span class="l">{{ L(r.figure.label, lang) }}</span></p>{% endif %}
+            <p>{{ L(r.text, lang) }}</p>
+          </li>
+          {% endfor %}
+        </ol>
+        {% endif %}
         {% if s.list %}<ol class="steps">{% for x in L(s.list, lang) %}<li>{{ x }}</li>{% endfor %}</ol>{% endif %}
         {% if s.image %}<figure class="psec-fig"><img src="{{ root }}{{ s.image }}" alt="{{ L(s.image_alt, lang) }}" loading="lazy"></figure>{% endif %}
       </div>
