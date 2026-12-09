@@ -23,7 +23,7 @@ position_short:
   en: Assistant Professor, University of Yamanashi
 lab:
   ja: 聴覚・音情報処理研究室
-  en: Auditory and Sound Information Processing Laboratory
+  en: Auditory and Acoustic Information Processing Laboratory
 lab_url: https://uy-cs-aslab.github.io/
 
 address:
@@ -49,7 +49,7 @@ links:
   - {label: researchmap, url: "https://researchmap.jp/t-toya"}
   - {label: KAKEN, url: "https://kaken.nii.ac.jp/ja/search/?qm=00911223"}
   - {label: X, url: "https://x.com/teruki_toya"}
-  - {label: {ja: 聴覚・音情報処理研究室, en: Auditory & Sound Info. Proc. Lab.}, url: "https://uy-cs-aslab.github.io/"}
+  - {label: {ja: 聴覚・音情報処理研究室, en: Auditory and Acoustic Information Processing Laboratory}, url: "https://uy-cs-aslab.github.io/"}
 
 # トップページに表示するニュース件数
 top_news_count: 5
