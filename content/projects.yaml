@@ -123,8 +123,7 @@
           figure: {value: "5–6 dB", label: {ja: 複合音の抑圧量（フィルタ適用）, en: "complex tones, with filters"}}
           text:
             ja: >-
-              知覚的相殺を「騒音を消す技術」としてだけでなく、骨導・軟骨伝導の聴覚伝達特性を推定する手段として捉え直す
-              枠組み PCATE を提案した。5周波数で求めた相殺条件を補間して広帯域の特性を推定したところ、骨導ではU字型の利得特性、
+              知覚的相殺を「騒音を消す技術」としてだけでなく、骨導・軟骨伝導の聴覚伝達特性を推定する手段として捉え直す枠組み PCATE を提案した。5周波数で求めた相殺条件を補間して広帯域の特性を推定したところ、骨導ではU字型の利得特性、
               軟骨伝導では平坦な特性が得られ、個人差の現れ方も周波数によって異なった。推定した特性から設計したフィルタにより、
               純音で約5–10 dB、複合音で約5–6 dBの抑圧を達成した。
             en: >-
@@ -212,50 +211,101 @@
   eyebrow: BONE-CONDUCTED WHISPER INTERFACE
   short: {ja: 骨導ささやき声, en: BC whisper}
   title:
-    ja: 騒音下でも届く、骨導ささやき声の音声入力
-    en: Bone-conducted whisper input that works even in noise
+    ja: 騒音の中でも、ささやき声で伝わる
+    en: Getting your message across in noise — with a whisper
   subtitle:
-    ja: 車室等の騒音環境に頑健な骨導ささやき声入力インタフェースの基盤研究
-    en: Toward a noise-robust bone-conducted whisper input interface for vehicle cabins
-  image: assets/img/projects/bcwhisper_vision.jpg
+    ja: 高騒音環境での音声コミュニケーションに向けた骨導ささやき声の音声変換
+    en: Converting bone-conducted whispers into natural speech for communication in loud environments
+  image: assets/img/projects/bcwhisper_solution.jpg
   image_alt:
-    ja: 骨導マイクロホンで収音したささやき声を車室騒音下で音声認識する将来像と本研究の対象を示す図
-    en: Vision of a driver using bone-conduction pickup and playback, and the research target of recognizing bone-conducted whispers
-  tags: {ja: [骨導マイクロホン, ささやき声, 音声認識, 自己教師あり学習], en: [Bone-conduction microphone, Whisper, Speech recognition, Self-supervised learning]}
+    ja: 高騒音環境では声が伝わりにくいという課題と、骨導マイクロホンで収音したささやき声をAIで通常音声に変換して伝える解決策を示す図
+    en: The problem of speech not getting through in a loud workplace, and the solution of converting bone-conducted whispers into normal speech with AI
+  tags: {ja: [骨導マイクロホン, ささやき声, 音声変換, 自己教師あり学習], en: [Bone-conduction microphone, Whispered speech, Voice conversion, Self-supervised learning]}
   summary:
     ja: >-
-      骨導マイクロホンで収音したささやき声を、車室のような低S/N環境でも安定して認識する。
-      自己教師あり音声表現を用いて、耳を塞がない双方向の音声HMIの入力基盤をつくる。
+      工場などの高騒音環境でも声が確実に伝わるよう、骨導マイクロホンで収音したささやき声を、
+      自己教師あり学習に基づく音声変換で自然な通常音声へ復元する。
     en: >-
-      We aim to recognize whispers captured by a bone-conduction microphone reliably even in low-SNR environments such as
-      car cabins, building the input side of a bidirectional, open-ear speech HMI with self-supervised speech representations.
+      To make speech get through even in loud environments such as factories, we restore whispers captured by a
+      bone-conduction microphone into natural normal speech using self-supervised voice conversion.
   sections:
-    - heading: {ja: 目指す将来像, en: Vision}
+    - heading: {ja: 背景と目的, en: Background and aim}
       body:
         ja: >-
-          自動車の運転や高騒音下での機械作業では、周囲音を聞きながら、視線や手を占有せずに車両・機械とやりとりできる
-          音声 Human-Machine Interface（HMI）が有用である。目指すのは、車室内で共有される音場への依存を減らし、
-          骨伝導による収音と提示によって運転者と車両の間に個別の音声通信チャネルを形成する、耳を塞がない双方向HMIである。
-          その第一段階として、技術的課題の大きい入力系に焦点を絞る。
+          工場や建設現場などの高騒音環境では、声が周囲の騒音に埋もれて相手に伝わりにくい。
+          骨導マイクロホンは、頭部の組織を伝わる音声振動を皮膚表面から収音するため、空気を伝わる環境騒音の影響を受けにくい。
+          さらに、ささやき声は声帯振動を伴わず、周囲への音声の漏れを抑えられる。
+          骨導マイクロホンでささやき声を収音できれば、騒音下でも、周囲に気を遣わずに使える音声コミュニケーション手段になり得る。
+          一方で、骨導音声は体内を伝わる間に約2 kHz以上の高域成分が大きく減衰し、ささやき声は調波構造を欠くため、
+          骨導ささやき声はこもった、かすれた音になる。本研究は、これを自然で聞き取りやすい通常音声へ変換することを目指す。
         en: >-
-          When driving or operating machinery in loud environments, a speech HMI that lets people interact without using
-          their eyes or hands — while still hearing their surroundings — is valuable. Our long-term goal is an open-ear,
-          bidirectional HMI that uses bone-conduction pickup and playback to form a personal speech channel between driver
-          and vehicle. As a first step we focus on the technically demanding input side.
+          In loud environments such as factories and construction sites, speech is easily masked by noise. Bone-conduction
+          microphones pick up speech vibrations transmitted through head tissue from the skin surface and are therefore
+          robust to airborne noise, and whispering avoids vocal-fold vibration and limits how far the voice spreads.
+          Capturing whispers with a bone-conduction microphone could thus provide a way to communicate in noise without
+          disturbing others. However, bone-conducted speech loses components above about 2 kHz, and whispers lack harmonic
+          structure, so bone-conducted whispers sound muffled and hoarse. We aim to convert them into natural, intelligible
+          normal speech.
     - heading: {ja: アプローチ, en: Approach}
       image: assets/img/projects/bcwhisper_steps.jpg
-      image_alt: {ja: 研究のステップを示す図, en: Research steps}
+      image_alt: {ja: 研究のステップを示すブロック図, en: Block diagram of the research steps}
       body:
         ja: >-
-          骨導マイクロホンは頭蓋骨や軟組織を伝わる音声振動を直接観測するため、空気を伝わる周囲騒音の影響を受けにくい。
-          これまでに、自己教師あり音声表現を用いて骨導ささやき声を通常音声へ変換する技術を開発してきた。
-          本研究ではこの変換で得られる音声特徴を直接音声認識に利用し、ロードノイズや空調騒音を模擬した環境で、
-          骨導ささやき声入力の明瞭性・頑健性と、ささやき声入力が成立する騒音条件・適用限界を明らかにする。
+          大規模な骨導音声のコーパスは存在しないため、少数の気導・骨導の同時収録から骨導の伝達特性を模擬するフィルタを作り、
+          大量のささやき声・通常音声から疑似的な骨導ささやき声を合成してデータを拡張する。
+          これを用いて自己教師あり学習の音声表現（HuBERT）を学習し、骨導ささやき声と通常音声を共通の音声単位（units）に写像したうえで、
+          音声合成器で通常音声を生成する。テキストのラベルや大量の対応音声を必要としないのが特長である。
         en: >-
-          Bone-conduction microphones observe speech vibration through the skull and soft tissue and are therefore less
-          affected by airborne noise. Having developed self-supervised conversion of bone-conducted whispers into normal
-          speech, we now use the converted representations directly for recognition, and evaluate intelligibility,
-          robustness and the noise conditions under which whisper input remains usable in simulated road and HVAC noise.
+          Because no large bone-conducted speech corpus exists, we build a filter that simulates the bone-conduction path
+          from a small set of simultaneous air/bone recordings, and synthesize large amounts of pseudo bone-conducted
+          whispers from whispered and normal speech. With these data, a self-supervised speech representation (HuBERT) is
+          trained to map bone-conducted whispers and normal speech to shared speech units, from which normal speech is
+          synthesized. No text labels or large parallel corpora are required.
+    - heading: {ja: 現在までの成果, en: Results so far}
+      results:
+        - year: "2026"
+          venue: SPECOM 2026
+          pub: "55619785"
+          title:
+            ja: 疑似骨導データ拡張と自己教師あり音声変換による骨導ささやき声の復元
+            en: Restoring bone-conducted whispers with self-supervised voice conversion and pseudo-BC data augmentation
+          figure: {value: "1.48 → 4.02", label: {ja: こもり感の主観評価（5段階・英語音声）, en: "muffledness score (5-point, English)"}}
+          text:
+            ja: >-
+              ささやき声→通常音声の変換法 WESPER を基に、疑似骨導ささやき声で音声表現を再学習する枠組みを提案した。
+              聴取実験では、かすれ感（2.05→2.93）とこもり感（1.48→4.02）がいずれも有意に改善し、
+              客観指標 UTMOS も 1.25 から 2.10 へ向上した。英語のみで学習したモデルでも日本語音声で同様の改善がみられた。
+              一方、調音・韻律の自然さには課題が残った。
+            en: >-
+              Building on WESPER, a whisper-to-normal voice conversion method, we retrained the speech representation with
+              pseudo bone-conducted whispers. Listening tests showed significant improvements in hoarseness (2.05→2.93)
+              and muffledness (1.48→4.02), and UTMOS rose from 1.25 to 2.10. Similar trends were observed for Japanese
+              speech with a model trained only on English. Naturalness of articulation and prosody remained a challenge.
+        - year: "2026"
+          venue: {ja: 日本音響学会 第156回（2026年秋季）研究発表会, en: ASJ Autumn Meeting 2026}
+          pub: "55619896"
+          title:
+            ja: 音声単位の系列変換による自然性と認識精度の向上
+            en: Improving naturalness and recognizability with unit-sequence conversion
+          figure: {value: "92 → 66 %", label: {ja: 単語誤り率（WESPER → 提案法）, en: "word error rate (WESPER → proposed)"}}
+          text:
+            ja: >-
+              2系統のデータ拡張で約760時間の疑似パラレルデータを構築し、骨導ささやき声側から通常音声側への音声単位の系列変換を教師あり学習で加えた。WESPER単独と比べて、UTMOS は女性 1.88→3.42、男性 2.43→3.52 と有意に向上し、
+              音声認識の単語誤り率は 92.4% から 65.7% に低減した。
+            en: >-
+              We built about 760 hours of pseudo-parallel data through two augmentation streams and added supervised
+              conversion of speech-unit sequences from the bone-conducted-whisper side to the normal-speech side. Compared
+              with WESPER alone, UTMOS improved significantly (female 1.88→3.42, male 2.43→3.52) and the word error rate of
+              speech recognition fell from 92.4% to 65.7%.
+    - heading: {ja: 今後の展開, en: Next steps}
+      body:
+        ja: >-
+          実際に収録した骨導ささやき声での変換試験と、聴取者による明瞭度・自然性の評価を進める。
+          さらに、骨導による収音と提示を組み合わせ、耳を塞がずに騒音下でやりとりできる双方向の音声コミュニケーションの実現をめざす。
+        en: >-
+          Next, we will test conversion on recorded bone-conducted whispers and evaluate intelligibility and naturalness
+          with listeners, aiming ultimately at bidirectional, open-ear speech communication in noise that combines
+          bone-conduction pickup and playback.
   grants: []
   match: "ささやき|whisper"
 
