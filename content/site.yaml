@@ -56,8 +56,8 @@ top_news_count: 5
 # researchmap から自動生成するニュースの対象期間（月）
 auto_news_months: 24
 
-# About の「学歴」に researchmap 以外で追加する項目（期間は複数可）
-extra_education:
+# About の「その他」に載せる項目（研究滞在など。期間は複数可。新しい順に並ぶ）
+other_experience:
   - periods: [["2017-10", "2018-01"], ["2018-09", "2018-10"]]
     text:
       ja: ドイツ・ドレスデン工科大学（Technische Universität Dresden）音響・音声コミュニケーション研究所 訪問研究学生（JAIST 博士後期課程副テーマ研究滞在）
