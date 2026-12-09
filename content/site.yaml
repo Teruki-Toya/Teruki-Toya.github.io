@@ -67,3 +67,9 @@ extra_education:
 membership_order:
   - "日本音響学会|Acoustical Society of Japan"
   - "アメリカ音響学会|米国音響学会|Acoustical Society of America"
+
+# 所属学会の表示名を researchmap の登録名から置き換える（正規表現: 表示名）
+membership_rename:
+  "アメリカ音響学会|Acoustical Society of America":
+    ja: 米国音響学会（The Acoustical Society of America）
+    en: The Acoustical Society of America

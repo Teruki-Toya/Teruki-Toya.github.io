@@ -567,6 +567,13 @@ def main():
             name = " ".join(str(v) for v in (m.get("academic_society_name") or {}).values())
             return next((k for k, rx in enumerate(_order) if rx.search(name)), len(_order))
         memberships = sorted(load_rm("association_memberships"), key=mem_key)
+        renames = [(re.compile(k), v) for k, v in (ctx.site.get("membership_rename") or {}).items()]
+        for m in memberships:
+            name = " ".join(str(v) for v in (m.get("academic_society_name") or {}).values())
+            for rx, v in renames:
+                if rx.search(name):
+                    m["academic_society_name"] = v
+                    break
         render("about.html", prefix + "about.html", profile=profile,
                career=sorted(load_rm("research_experience"), key=lambda x: x.get("from_date", ""), reverse=True),
                education=education,
