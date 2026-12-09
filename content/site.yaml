@@ -22,9 +22,9 @@ position_short:
   ja: 山梨大学 大学院総合研究部 工学域 助教
   en: Assistant Professor, University of Yamanashi
 lab:
-  ja: メディア感性工学研究室
-  en: Media Kansei Engineering Laboratory
-lab_url: https://www.ccn.yamanashi.ac.jp/~ozawa/
+  ja: 聴覚・音情報処理研究室
+  en: Auditory and Sound Information Processing Laboratory
+lab_url: https://uy-cs-aslab.github.io/
 
 address:
   ja: 〒400-8511 山梨県甲府市武田4-3-11 山梨大学
@@ -49,9 +49,21 @@ links:
   - {label: researchmap, url: "https://researchmap.jp/t-toya"}
   - {label: KAKEN, url: "https://kaken.nii.ac.jp/ja/search/?qm=00911223"}
   - {label: X, url: "https://x.com/teruki_toya"}
-  - {label: {ja: メディア感性工学研究室, en: Media Kansei Eng. Lab.}, url: "https://www.ccn.yamanashi.ac.jp/~ozawa/"}
+  - {label: {ja: 聴覚・音情報処理研究室, en: Auditory & Sound Info. Proc. Lab.}, url: "https://uy-cs-aslab.github.io/"}
 
 # トップページに表示するニュース件数
 top_news_count: 5
 # researchmap から自動生成するニュースの対象期間（月）
 auto_news_months: 24
+
+# About の「学歴」に researchmap 以外で追加する項目（期間は複数可）
+extra_education:
+  - periods: [["2017-10", "2018-01"], ["2018-09", "2018-10"]]
+    text:
+      ja: ドイツ・ドレスデン工科大学（Technische Universität Dresden）音響・音声コミュニケーション研究所 訪問研究学生（JAIST 博士後期課程副テーマ研究滞在）
+      en: Visiting Research Student, Institute of Acoustics and Speech Communication, Technische Universität Dresden, Germany (minor research of the JAIST doctoral program)
+
+# About の「所属学会」の並び順（正規表現。ここに無い学会は researchmap の順で後ろに並ぶ）
+membership_order:
+  - "日本音響学会|Acoustical Society of Japan"
+  - "アメリカ音響学会|米国音響学会|Acoustical Society of America"

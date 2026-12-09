@@ -65,7 +65,7 @@ T = {  # UI 文言
         "role_pi": "代表", "role_co": "分担", "period": "期間",
         "recent_pubs": "最近の主な業績", "invited": "招待", "detail": "詳しく見る →",
         "degrees": "学位", "career": "経歴", "education": "学歴", "memberships": "所属学会", "interests": "研究キーワード", "areas": "研究分野",
-        "contact": "連絡先", "updated": "業績データ: researchmap（自動更新）", "last_build": "最終更新",
+        "contact": "連絡先", "awards": "受賞", "updated": "業績データ: researchmap（自動更新）", "last_build": "最終更新",
         "count_suffix": "件", "lang_label": "言語",
     },
     "en": {
@@ -81,7 +81,7 @@ T = {  # UI 文言
         "role_pi": "PI", "role_co": "Co-I", "period": "Period",
         "recent_pubs": "Selected recent publications", "invited": "Invited", "detail": "Read more →",
         "degrees": "Degrees", "career": "Career", "education": "Education", "memberships": "Memberships", "interests": "Keywords", "areas": "Research areas",
-        "contact": "Contact", "updated": "Publication data: researchmap (auto-synced)", "last_build": "Last update",
+        "contact": "Contact", "awards": "Awards", "updated": "Publication data: researchmap (auto-synced)", "last_build": "Last update",
         "count_suffix": "", "lang_label": "Language",
     },
 }
@@ -556,10 +556,21 @@ def main():
                    items_by_id={i["id"]: i for i in items})
         render("publications.html", prefix + "publications.html", items=items, fys=fys, counts=counts)
         render("grants.html", prefix + "grants.html", grants=grants)
+        education = [{"periods": [[x.get("from_date"), x.get("to_date")]],
+                      "text": " ".join(v for v in [L(x.get("affiliation"), lang), L(x.get("department"), lang), L(x.get("course"), lang)] if v)}
+                     for x in load_rm("education")]
+        education += [{"periods": e["periods"], "text": L(e["text"], lang)} for e in ctx.site.get("extra_education") or []]
+        education.sort(key=lambda x: str(x["periods"][0][0] or ""), reverse=True)
+        order = [re.compile(r) for r in ctx.site.get("membership_order") or []]
+
+        def mem_key(m, _order=order):
+            name = " ".join(str(v) for v in (m.get("academic_society_name") or {}).values())
+            return next((k for k, rx in enumerate(_order) if rx.search(name)), len(_order))
+        memberships = sorted(load_rm("association_memberships"), key=mem_key)
         render("about.html", prefix + "about.html", profile=profile,
                career=sorted(load_rm("research_experience"), key=lambda x: x.get("from_date", ""), reverse=True),
-               education=sorted(load_rm("education"), key=lambda x: x.get("from_date", ""), reverse=True),
-               memberships=load_rm("association_memberships"), interests=load_rm("research_interests"),
+               education=education,
+               memberships=memberships, interests=load_rm("research_interests"),
                areas=load_rm("research_areas"), awards=[i for i in items if i["cat"] == "awards"])
     print(f"built: {len(items)} items, {len(news)} news, {len(projects)} projects, {len(grants)} grants -> {OUT}")
 
